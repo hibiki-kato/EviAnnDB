@@ -1,0 +1,8 @@
+*.gff.gz binary
+*.tsv text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.patch -text -whitespace
+*.sh text eol=lf

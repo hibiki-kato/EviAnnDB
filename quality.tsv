@@ -1,0 +1,8 @@
+species	warning
+Dictyostelium_discoideum	No readthrough IDs loaded. This can also mean no readthroughs were found.
+Limulus_polyphemus	Sequence extraction errors in the run log.
+Limulus_polyphemus	Log lacks final output message.
+Medicago_truncatula	Two SNAP jobs were killed (batches 2 and 4, plus strand).
+Owenia_fusiformis	Some long protein alignment hits were skipped at the DP limit.
+Physcomitrium_patens	BLASTP aborted during annotation.
+Ustilago_maydis	No readthrough IDs loaded. This can also mean no readthroughs were found.

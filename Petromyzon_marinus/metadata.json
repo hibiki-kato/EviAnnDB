@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Petromyzon marinus",
+    "taxid": 7757,
+    "group": "jawless fish"
+  },
+  "annotation": {
+    "file": "Petromyzon_marinus.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 9846022,
+    "sha256": "06f42114527378460173bb08f1f952aa2ffb8111762f8479a9969f7396f258f2",
+    "checksum_record": "Petromyzon_marinus.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 20188,
+      "protein_coding_genes": 17811,
+      "processed_pseudo_gene_transcripts": 71,
+      "processed_pseudo_genes": 68,
+      "transcripts": 42594,
+      "long_non_coding_rnas": 2366,
+      "distinct_proteins": 30959
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Thu Dec 17 15:56:55 EST 2026",
+    "threads": 16,
+    "threads_source": "last_eviann_start_log",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "25f16019962a1c6232ab6e60e8af907327a486148855c957b2b5797e3a2bfb0d",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_048934315.1",
+      "name": "UKy_Petmar_22M1.pri1.0",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_048934315.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_048934315.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "a1fb666c8d223b1daeda0f423f77cbca3e59725c6c60b192553409f4de0db6fa"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR39449149",
+          "study": "PRJNA1489501",
+          "sample": "SAMN61385021",
+          "tissue": "Embryos",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 48070680,
+          "hisat2_mode": "default",
+          "aligned_percent": 84.33,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR39449149",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39449149/SRR39449149"
+        },
+        {
+          "order": 2,
+          "run": "SRR31136589",
+          "study": "PRJNA1178647",
+          "sample": "SAMN44474001",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 44164884,
+          "hisat2_mode": "default",
+          "aligned_percent": 86.42,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR31136589",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR31136589/SRR31136589"
+        },
+        {
+          "order": 3,
+          "run": "SRR31094281",
+          "study": "PRJNA1176540",
+          "sample": "SAMN44405938",
+          "tissue": "Retina",
+          "instrument": "NextSeq 500",
+          "read_pairs": 52773921,
+          "hisat2_mode": "default",
+          "aligned_percent": 89.98,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR31094281",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR31094281/SRR31094281"
+        },
+        {
+          "order": 4,
+          "run": "SRR13478422",
+          "study": "PRJNA693019",
+          "sample": "SAMN17374849",
+          "tissue": "Liver",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 59294215,
+          "hisat2_mode": "default",
+          "aligned_percent": 92.57,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR13478422",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13478422/SRR13478422"
+        },
+        {
+          "order": 5,
+          "run": "SRR15275627",
+          "study": "PRJNA749754",
+          "sample": "SAMN20400608",
+          "tissue": "gonad",
+          "instrument": "Illumina HiSeq 4000",
+          "read_pairs": 40162667,
+          "hisat2_mode": "default",
+          "aligned_percent": 89.56,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR15275627",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR15275627/SRR15275627"
+        },
+        {
+          "order": 6,
+          "run": "SRR12779026",
+          "study": "PRJNA667554",
+          "sample": "SAMN16377948",
+          "tissue": "muscle",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 57033157,
+          "hisat2_mode": "default",
+          "aligned_percent": 90.1,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR12779026",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR12779026/SRR12779026"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "5b5d80581aed8e182152bd19baceba129f95ffcfd54cf6b586ec3f5c0c09ca69",
+      "records": 98599,
+      "deduplicated_records": 72842,
+      "assemblies": [
+        {
+          "species": "Lampetra fluviatilis",
+          "assembly": "GCF_964198595.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-01-21",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964198595.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_964198595.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Lampetra planeri",
+          "assembly": "GCF_965212315.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-01-15",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_965212315.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_965212315.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Lethenteron reissneri",
+          "assembly": "GCF_015708825.2",
+          "shared_rank": "family",
+          "annotation_date": "2023-12-07",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_015708825.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_015708825.2/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

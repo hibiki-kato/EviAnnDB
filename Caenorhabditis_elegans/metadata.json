@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Caenorhabditis elegans",
+    "taxid": 6239,
+    "group": "nematode"
+  },
+  "annotation": {
+    "file": "Caenorhabditis_elegans.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 4428454,
+    "sha256": "8a24a513e819ba2a21d3e358c07b8d5175b8962b35641ae8fc78221fbb64229e",
+    "checksum_record": "Caenorhabditis_elegans.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 15875,
+      "protein_coding_genes": 15397,
+      "processed_pseudo_gene_transcripts": 83,
+      "processed_pseudo_genes": 68,
+      "transcripts": 25383,
+      "long_non_coding_rnas": 412,
+      "distinct_proteins": 22634
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Wed Dec 16 04:04:05 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "environment"
+    },
+    "log_sha256": "8d1dcd10a468f7573eff98d3484a4d6a07abd1ce9cc8ed5ffdcae75a7814a8d2",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000002985.6",
+      "name": "WBcel235",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002985.6/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000002985.6/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "f17425f424abd1836308cae8a878c170146e12057f9b4a117b8bd26c80cb4ad3"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR41423375",
+          "study": "PRJNA1551778",
+          "sample": "SAMN64484370",
+          "tissue": "whole organism",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 27801785,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41423375",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41423375/SRR41423375"
+        },
+        {
+          "order": 2,
+          "run": "SRR41877468",
+          "study": "PRJNA1564851",
+          "sample": "SAMN65424042",
+          "tissue": "whole-worm",
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 24195187,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41877468",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41877468/SRR41877468"
+        },
+        {
+          "order": 3,
+          "run": "SRR34971137",
+          "study": "PRJNA1305211",
+          "sample": "SAMN50589773",
+          "tissue": "whole animal",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 53376505,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR34971137",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR34971137/SRR34971137"
+        },
+        {
+          "order": 4,
+          "run": "SRR16694174",
+          "study": "PRJNA777125",
+          "sample": "SAMN22837077",
+          "tissue": null,
+          "instrument": "NextSeq 500",
+          "read_pairs": 53918919,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR16694174",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16694174/SRR16694174"
+        },
+        {
+          "order": 5,
+          "run": "SRR41427055",
+          "study": "PRJNA1552021",
+          "sample": "SAMN64489845",
+          "tissue": "Whole organism",
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 25352586,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41427055",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41427055/SRR41427055"
+        }
+      ],
+      "selected_but_not_used": [
+        "ERR18297652"
+      ]
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "c63732b15f06385cadbdb60e6687da7d04a76704a6c62ea31f6c561ef43ae0d6",
+      "records": 132355,
+      "deduplicated_records": 131171,
+      "assemblies": [
+        {
+          "species": "Caenorhabditis remanei",
+          "assembly": "GCF_010183535.1",
+          "shared_rank": "genus",
+          "annotation_date": "2023-02-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_010183535.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_010183535.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Caenorhabditis briggsae",
+          "assembly": "GCF_000004555.2",
+          "shared_rank": "genus",
+          "annotation_date": "2021-12-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000004555.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000004555.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Necator americanus",
+          "assembly": "GCF_031761385.1",
+          "shared_rank": "order",
+          "annotation_date": "2024-04-01",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_031761385.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_031761385.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Brugia malayi",
+          "assembly": "GCF_000002995.4",
+          "shared_rank": "order",
+          "annotation_date": "2021-08-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002995.4/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000002995.4/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Strongyloides ratti",
+          "assembly": "GCF_001040885.1",
+          "shared_rank": "order",
+          "annotation_date": "2018-04-11",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001040885.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001040885.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Loa loa",
+          "assembly": "GCF_000183805.2",
+          "shared_rank": "order",
+          "annotation_date": "2017-03-13",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000183805.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000183805.2/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

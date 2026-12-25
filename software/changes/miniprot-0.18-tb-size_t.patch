@@ -1,0 +1,42 @@
+# miniprot 0.18 (and upstream master as of 2026-12-19, unchecked): the traceback size nl*slen and the row offset i*slen
+# are int32 products. A gap DP above 2^31*8 cells (~1.7e10, 16-bit lanes) overflows: a negative size makes kalloc abort with
+# '[morecore] insufficient memory'; a size that wraps to a small positive number would under-allocate. Cast to size_t.
+# Apply with -p1 in miniprot-0.18/ after miniprot-0.18-dpcap.patch.
+--- miniprot-0.18/nasw-sse.c	2026-12-19 12:15:08.222272724 -0500
++++ miniprot-0.18/nasw-sse.c	2026-12-19 12:15:08.224364332 -0500
+@@ -43,7 +43,7 @@
+ 	uint32_t *cigar = *cigar_, tmp;
+ 	assert(vs == 4 || vs == 8);
+ 	while (i >= 2 && j >= 0) {
+-		const __m128i *tbi = &tb[i * slen];
++		const __m128i *tbi = &tb[(size_t)i * slen];
+ 		int32_t x = *((int16_t*)&tbi[j%slen] + j/slen);
+ 		int32_t state, ext;
+ 		if (vs == 4) x = *((int32_t*)&tbi[j%slen] + j/slen);
+@@ -248,7 +248,7 @@
+ 	D = Hmax + slen, D1 = D + slen, D2 = D1 + slen, D3 = D2 + slen; \
+ 	A = D3 + slen, B = A + slen, C = B + slen; \
+ 	if ((opt->flag & NS_F_CIGAR) && !is_ext) \
+-		tb = ns_alloc16(km, nl * slen, &mem_tb);
++		tb = ns_alloc16(km, (size_t)nl * slen, &mem_tb);
+ 
+ #define NS_GEN_INIT1(_suf) \
+ 	for (i = 0; i < (slen + 1) * 5 + slen * 7; ++i) \
+@@ -443,7 +443,7 @@
+ 		}
+ 	} else {
+ 		for (i = 2; i < nl; ++i) {
+-			__m128i *tbi = tb + i * slen;
++			__m128i *tbi = tb + (size_t)i * slen;
+ 			NS_GEN_INIT2(epi16)
+ 			for (j = 0; j < slen; ++j) {
+ 				__m128i h, t, u, v, y, z;
+@@ -638,7 +638,7 @@
+ 		}
+ 	} else {
+ 		for (i = 2; i < nl; ++i) {
+-			__m128i *tbi = tb + i * slen;
++			__m128i *tbi = tb + (size_t)i * slen;
+ 			NS_GEN_INIT2(epi32)
+ 			for (j = 0; j < slen; ++j) {
+ 				__m128i h, t, u, v, y, z;

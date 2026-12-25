@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Lepisosteus oculatus",
+    "taxid": 7918,
+    "group": "fish"
+  },
+  "annotation": {
+    "file": "Lepisosteus_oculatus.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 13003137,
+    "sha256": "781ced9bd1f0496b141471855737ffeb04a4fd9af463e643004e4f321c3f65a6",
+    "checksum_record": "Lepisosteus_oculatus.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 22178,
+      "protein_coding_genes": 21002,
+      "processed_pseudo_gene_transcripts": 193,
+      "processed_pseudo_genes": 182,
+      "transcripts": 56396,
+      "long_non_coding_rnas": 996,
+      "distinct_proteins": 45250
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Wed Dec 16 19:04:42 EST 2026",
+    "threads": 16,
+    "threads_source": "last_eviann_start_log",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "49dbf7fddcd3dc76396299d7fa389a0bd7f154cbf9090ac9a76286c991103428",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": [
+      "Some RNA runs used --no-temp-splicesite. See inputs.rna.runs."
+    ]
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_040954835.1",
+      "name": "fLepOcu1.hap2",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040954835.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_040954835.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "53a716d08963f124379539d108ff945cb1d583ae3e6d75db88bb73617c5094f8"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "DRR088971",
+          "study": "PRJDB5598",
+          "sample": "SAMD00076187",
+          "tissue": "olfactory epithelium",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 15263612,
+          "hisat2_mode": "default",
+          "aligned_percent": 77.45,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/DRR088971",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR088971/DRR088971"
+        },
+        {
+          "order": 2,
+          "run": "SRR1693778",
+          "study": "PRJNA269317",
+          "sample": "SAMN03253063",
+          "tissue": "kidney,lung,brain,spleen,heart,liver",
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 39240396,
+          "hisat2_mode": "default",
+          "aligned_percent": 83.34,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR1693778",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR1693778/SRR1693778"
+        },
+        {
+          "order": 3,
+          "run": "SRR1524252",
+          "study": "PRJNA255881",
+          "sample": "SAMN02929475",
+          "tissue": "Heart",
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 44977672,
+          "hisat2_mode": "default",
+          "aligned_percent": 84.45,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR1524252",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR1524252/SRR1524252"
+        },
+        {
+          "order": 4,
+          "run": "SRR1287992",
+          "study": "PRJNA247500",
+          "sample": "SAMN02781061",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 22992842,
+          "hisat2_mode": "default",
+          "aligned_percent": 87.98,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR1287992",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR1287992/SRR1287992"
+        },
+        {
+          "order": 5,
+          "run": "SRR1524259",
+          "study": "PRJNA255881",
+          "sample": "SAMN02929482",
+          "tissue": "Ovary",
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 34448748,
+          "hisat2_mode": "--no-temp-splicesite",
+          "aligned_percent": 93.5,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR1524259",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR1524259/SRR1524259"
+        },
+        {
+          "order": 6,
+          "run": "SRR1288141",
+          "study": "PRJNA247500",
+          "sample": "SAMN02781078",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 20389148,
+          "hisat2_mode": "default",
+          "aligned_percent": 85.5,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR1288141",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR1288141/SRR1288141"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "bb97cb2f1b3f61e7557900fd04e5e88f0088121e5e37e7b7617dacba79c8abd6",
+      "records": 688998,
+      "deduplicated_records": 580269,
+      "assemblies": [
+        {
+          "species": "Lepisosteus platostomus",
+          "assembly": "GCF_059453375.1",
+          "shared_rank": "genus",
+          "annotation_date": "2026-09-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059453375.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059453375.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Atractosteus spatula",
+          "assembly": "GCF_055471065.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-09-24",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_055471065.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_055471065.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Amia ocellicauda",
+          "assembly": "GCF_036373705.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-09-26",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036373705.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_036373705.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Cyprinus carpio",
+          "assembly": "GCF_050881965.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-20",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_050881965.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_050881965.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Clupea harengus",
+          "assembly": "GCF_040183275.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040183275.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_040183275.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Oncorhynchus mykiss",
+          "assembly": "GCF_057628025.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-10-26",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_057628025.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_057628025.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Pimephales promelas",
+          "assembly": "GCF_988280905.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-28",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_988280905.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_988280905.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Hippocampus bargibanti",
+          "assembly": "GCF_051943395.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-25",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051943395.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051943395.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Salmo salar",
+          "assembly": "GCF_965601325.2",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_965601325.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_965601325.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Hippichthys cyanospilos",
+          "assembly": "GCF_059441005.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-11",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059441005.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059441005.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Idiotropiscis lumnitzeri",
+          "assembly": "GCF_059441095.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059441095.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059441095.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Urocampus carinirostris",
+          "assembly": "GCF_059441175.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059441175.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059441175.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

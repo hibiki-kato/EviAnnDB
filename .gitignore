@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.bam
+*.bai
+*.fastq*
+*.fq*
+*.gtf*
+*.faa*
+*.fna*
+*.tar*
+*.log
+*.partial
+*.palign.gff.gz

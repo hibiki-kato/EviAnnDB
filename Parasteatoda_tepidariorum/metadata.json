@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Parasteatoda tepidariorum",
+    "taxid": 114398,
+    "group": "arachnid"
+  },
+  "annotation": {
+    "file": "Parasteatoda_tepidariorum.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 4985316,
+    "sha256": "d3be988432bdd9e9c903d0899af75a69c0c9c9d4084d2b72abc47539604f58fc",
+    "checksum_record": "Parasteatoda_tepidariorum.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 14274,
+      "protein_coding_genes": 13047,
+      "processed_pseudo_gene_transcripts": 30,
+      "processed_pseudo_genes": 30,
+      "transcripts": 21895,
+      "long_non_coding_rnas": 1215,
+      "distinct_proteins": 18261
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Wed Dec 16 17:49:19 EST 2026",
+    "threads": 16,
+    "threads_source": "last_eviann_start_log",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "b6b02bc99d572d146d2269fff980ac1309af1de720f2dac8beadf1fc4b236bbf",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": [
+      "Some RNA runs used --no-temp-splicesite. See inputs.rna.runs."
+    ]
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_982258835.1",
+      "name": "Ptep-v5.0",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_982258835.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_982258835.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "ec4ab8ef54862625b1160d3cc2512ea63442a6724dde736140a0f05570e8be20"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR31719995",
+          "study": "PRJNA1198402",
+          "sample": "SAMN45842443",
+          "tissue": "embryo",
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 38548201,
+          "hisat2_mode": "default",
+          "aligned_percent": 69.6,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR31719995",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR31719995/SRR31719995"
+        },
+        {
+          "order": 2,
+          "run": "SRR28329355",
+          "study": "PRJNA1087249",
+          "sample": "SAMN40435825",
+          "tissue": "Chelicerae with venom glands from multiple individuals",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 52326134,
+          "hisat2_mode": "default",
+          "aligned_percent": 81.72,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR28329355",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR28329355/SRR28329355"
+        },
+        {
+          "order": 3,
+          "run": "SRR23434862",
+          "study": "PRJNA934108",
+          "sample": "SAMN33266435",
+          "tissue": "venom gland",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 45020606,
+          "hisat2_mode": "default",
+          "aligned_percent": 85.76,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR23434862",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR23434862/SRR23434862"
+        },
+        {
+          "order": 4,
+          "run": "SRR13790148",
+          "study": "PRJNA704711",
+          "sample": "SAMN18053585",
+          "tissue": "Minor Ampulate Glands",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 26613544,
+          "hisat2_mode": "--no-temp-splicesite",
+          "aligned_percent": 82.54,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR13790148",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR13790148/SRR13790148"
+        },
+        {
+          "order": 5,
+          "run": "DRR165474",
+          "study": "PRJDB7399",
+          "sample": "SAMD00157205",
+          "tissue": "Whole body",
+          "instrument": "NextSeq 500",
+          "read_pairs": 22118397,
+          "hisat2_mode": "default",
+          "aligned_percent": 70.25,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/DRR165474",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR165474/DRR165474"
+        }
+      ],
+      "selected_but_not_used": [
+        "SRR36811517"
+      ]
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "faa33f8b72c8647b026dfce060e1bb6b124f6e9e1feb08e3eb4b2daf09bfdf19",
+      "records": 109108,
+      "deduplicated_records": 92138,
+      "assemblies": [
+        {
+          "species": "Argiope bruennichi",
+          "assembly": "GCF_947563725.1",
+          "shared_rank": "order",
+          "annotation_date": "2023-05-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_947563725.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_947563725.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Uloborus diversus",
+          "assembly": "GCF_026930045.1",
+          "shared_rank": "order",
+          "annotation_date": "2023-03-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_026930045.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_026930045.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Stegodyphus dumicola",
+          "assembly": "GCF_044657685.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-07-09",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_044657685.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_044657685.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Pholcus phalangioides",
+          "assembly": "GCF_987345545.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-10-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_987345545.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_987345545.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

@@ -1,0 +1,44 @@
+--- a/align.c	2025-07-11 12:49:00.000000000 -0400
++++ b/align.c	2026-12-18 23:18:36.701877697 -0500
+@@ -1,3 +1,4 @@
++#include <stdlib.h>
+ #include <stdio.h>
+ #include <assert.h>
+ #include "mppriv.h"
+@@ -264,6 +265,36 @@
+ 	ctg_len = mi->nt->ctg[r->vid>>1].len;
+ 	as = r->vs > extl? r->vs - extl : 0;
+ 	ae = r->ve + extr < ctg_len? r->ve + extr : ctg_len;
++	{ // EviAnn site-DB panel patch (2026-12-18): skip a hit whose largest DP would be above MINIPROT_MAX_DP_CELLS
++	  // (nt x aa cells; the traceback alone takes 2 bytes per cell). Unset or 0: no limit, same as upstream.
++		const char *env = getenv("MINIPROT_MAX_DP_CELLS");
++		int64_t max_cells = env? atoll(env) : 0;
++		if (max_cells > 0) {
++			int64_t c, mx, ne_prev, vs1 = r->vs + (r->a[i0]>>32) + 1;
++			int32_t ae_prev, as1 = ((int32_t)r->a[i0]<<1>>1) + 1, j;
++			mx = (vs1 - as) * (int64_t)as1; // left extension
++			ne_prev = vs1 - r->vs, ae_prev = as1;
++			for (j = i0 + 1; j < r->cnt; ++j) { // gaps between kept anchors
++				int64_t ne1;
++				int32_t ae1;
++				if (!(r->a[j]>>31&1)) continue;
++				ne1 = (r->a[j]>>32) + 1, ae1 = ((int32_t)r->a[j]<<1>>1) + 1;
++				c = (ne1 - ne_prev) * (int64_t)(ae1 - ae_prev);
++				if (c > mx) mx = c;
++				ne_prev = ne1, ae_prev = ae1;
++			}
++			c = (ae - (r->vs + ne_prev)) * (int64_t)(len - ae_prev); // right extension
++			if (c > mx) mx = c;
++			if (mx > max_cells) {
++				fprintf(stderr, "[W::mp_align] skipped a hit on %s (query length %d aa, hit %ld-%ld on the %c strand): its DP needs %.3g cells, above MINIPROT_MAX_DP_CELLS\n",
++						mi->nt->ctg[r->vid>>1].name, len, (long)r->vs, (long)r->ve, "+-"[r->vid&1], (double)mx);
++				r->cnt = 0;
++				return;
++			}
++			if (mx * 10 > max_cells)
++				fprintf(stderr, "[M::mp_align] large DP kept on %s (query length %d aa): %.3g cells\n", mi->nt->ctg[r->vid>>1].name, len, (double)mx);
++		}
++	}
+ 	nt = Kmalloc(km, uint8_t, ae - as);
+ 	l_nt = mp_ntseq_get_by_v(mi->nt, r->vid, as, ae, nt);
+ 	assert(l_nt == ae - as);

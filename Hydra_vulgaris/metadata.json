@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Hydra vulgaris",
+    "taxid": 6087,
+    "group": "cnidarian"
+  },
+  "annotation": {
+    "file": "Hydra_vulgaris.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 2615424,
+    "sha256": "f7be80c6915438839b3609780073c106cebe9bac1d9f3e90fed3557fd4d49892",
+    "checksum_record": "evidence/genome.fna.pseudo_label.gff.gz",
+    "run_log_counts": {
+      "genes": 9865,
+      "protein_coding_genes": 8728,
+      "processed_pseudo_gene_transcripts": 58,
+      "processed_pseudo_genes": 57,
+      "transcripts": 12147,
+      "long_non_coding_rnas": 1099,
+      "distinct_proteins": 11122
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Tue Dec 15 00:52:07 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "environment",
+      "hisat2": "environment"
+    },
+    "log_sha256": "742bfde9999e00fb93ad8cacd79658902912dd320855c4792f70739ac6db9fa5",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_037890685.1",
+      "name": "HydraT2T_105",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037890685.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_037890685.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "c97e2be1704ef3bb04e6bbfca409efa6f40172f3e08c1cb975648cfa86e12550"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR36435299",
+          "study": "PRJNA1373231",
+          "sample": "SAMN53646970",
+          "tissue": "Regenerating head",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 36907815,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36435299",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36435299/SRR36435299"
+        },
+        {
+          "order": 2,
+          "run": "SRR26301092",
+          "study": "PRJNA997121",
+          "sample": "SAMN37703790",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 49519699,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR26301092",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR26301092/SRR26301092"
+        },
+        {
+          "order": 3,
+          "run": "SRR28267685",
+          "study": "PRJNA1085514",
+          "sample": "SAMN40303404",
+          "tissue": "whole organism",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 35376194,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR28267685",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR28267685/SRR28267685"
+        },
+        {
+          "order": 4,
+          "run": "SRR26316190",
+          "study": "PRJNA1025170",
+          "sample": "SAMN37714757",
+          "tissue": "whole organism",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 53371041,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR26316190",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR26316190/SRR26316190"
+        },
+        {
+          "order": 5,
+          "run": "SRR17499022",
+          "study": "PRJNA795624",
+          "sample": "SAMN24743732",
+          "tissue": "regenerating hypostome",
+          "instrument": "NextSeq 500",
+          "read_pairs": 52283085,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR17499022",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR17499022/SRR17499022"
+        },
+        {
+          "order": 6,
+          "run": "SRR18361998",
+          "study": "PRJNA816482",
+          "sample": "SAMN26677894",
+          "tissue": "Whole Animal",
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 22694666,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR18361998",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR18361998/SRR18361998"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "befdbca4af1d28d4177e77d6a89fb5dee8f339576414c75d01fa48dc576bce01",
+      "records": 94649,
+      "deduplicated_records": 80922,
+      "assemblies": [
+        {
+          "species": "Hydra viridissima",
+          "assembly": "GCF_058129835.1",
+          "shared_rank": "genus",
+          "annotation_date": "2026-10-30",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_058129835.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_058129835.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Hydractinia symbiolongicarpus",
+          "assembly": "GCF_029227915.1",
+          "shared_rank": "order",
+          "annotation_date": "2023-06-08",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029227915.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_029227915.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Clytia hemisphaerica",
+          "assembly": "GCF_902728285.1",
+          "shared_rank": "class",
+          "annotation_date": "2024-07-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902728285.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_902728285.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Lumbricus terrestris",
+    "taxid": 6398,
+    "group": "annelid"
+  },
+  "annotation": {
+    "file": "Lumbricus_terrestris.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 4689024,
+    "sha256": "d3c3b9afb5bc3234ecb46ed0089661fae414ac2bd2b8ed06356aa5277ebff1fd",
+    "checksum_record": "Lumbricus_terrestris.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 16560,
+      "protein_coding_genes": 13222,
+      "processed_pseudo_gene_transcripts": 92,
+      "processed_pseudo_genes": 91,
+      "transcripts": 20409,
+      "long_non_coding_rnas": 3269,
+      "distinct_proteins": 17276
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Sat Dec 19 12:18:09 EST 2026",
+    "threads": 4,
+    "threads_source": "last_eviann_start_log",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "4d38ab1492be4ceffac54f61a3254b40a77d13d280ab65ba38e80d415cfb47dd",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 4 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": [
+      "Long miniprot pass used DP cap and size_t traceback fix."
+    ]
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCA_949752735.1",
+      "name": "",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949752735.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCA_949752735.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "cd40610e567d68201fd32b111e7abf75fd7905f168e368bd9334ad21a1245fc6"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR33558084",
+          "study": "PRJNA1142194",
+          "sample": "SAMN42903964",
+          "tissue": "posterior end_whole tissue",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 59681258,
+          "hisat2_mode": "default",
+          "aligned_percent": 65.54,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33558084",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33558084/SRR33558084"
+        },
+        {
+          "order": 2,
+          "run": "ERR12642427",
+          "study": "PRJEB59399",
+          "sample": "SAMEA10201122",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 29544288,
+          "hisat2_mode": "default",
+          "aligned_percent": 61.3,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/ERR12642427",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR12642427/ERR12642427"
+        },
+        {
+          "order": 3,
+          "run": "SRR33558070",
+          "study": "PRJNA1142194",
+          "sample": "SAMN42903977",
+          "tissue": "posterior end_whole tissue",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 59602948,
+          "hisat2_mode": "default",
+          "aligned_percent": 63.62,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33558070",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33558070/SRR33558070"
+        },
+        {
+          "order": 4,
+          "run": "ERR10851549",
+          "study": "PRJEB59399",
+          "sample": "SAMEA7524169",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 4000",
+          "read_pairs": 18582008,
+          "hisat2_mode": "default",
+          "aligned_percent": 65.68,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/ERR10851549",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR10851549/ERR10851549"
+        },
+        {
+          "order": 5,
+          "run": "SRR33558081",
+          "study": "PRJNA1142194",
+          "sample": "SAMN42903988",
+          "tissue": "posterior end_whole tissue",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 58074633,
+          "hisat2_mode": "default",
+          "aligned_percent": 65.24,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33558081",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33558081/SRR33558081"
+        },
+        {
+          "order": 6,
+          "run": "SRR33558062",
+          "study": "PRJNA1142194",
+          "sample": "SAMN42903966",
+          "tissue": "posterior end_whole tissue",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 56389157,
+          "hisat2_mode": "default",
+          "aligned_percent": 68.31,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33558062",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33558062/SRR33558062"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "6a2b7a23b34a21696a7cf12399529f0682f3fa92944c896ac412f7ac80a05eff",
+      "records": 537476,
+      "deduplicated_records": 423377,
+      "assemblies": [
+        {
+          "species": "Helobdella robusta",
+          "assembly": "GCF_000326865.2",
+          "shared_rank": "class",
+          "annotation_date": "2014-09-03",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000326865.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000326865.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phorcus turbinatus",
+          "assembly": "GCF_965237135.1",
+          "shared_rank": "other",
+          "annotation_date": "2026-12-04",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_965237135.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_965237135.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Deroceras laeve",
+          "assembly": "GCF_051403575.1",
+          "shared_rank": "other",
+          "annotation_date": "2026-11-25",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051403575.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051403575.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Sinotaia quadrata",
+          "assembly": "GCF_052818805.1",
+          "shared_rank": "other",
+          "annotation_date": "2026-11-23",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_052818805.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_052818805.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Sinohyriopsis cumingii",
+          "assembly": "GCF_028554795.1",
+          "shared_rank": "other",
+          "annotation_date": "2026-10-13",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_028554795.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_028554795.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Octopus bimaculoides",
+          "assembly": "GCF_046866305.1",
+          "shared_rank": "other",
+          "annotation_date": "2026-10-07",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_046866305.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_046866305.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Perna viridis",
+          "assembly": "GCF_037379345.1",
+          "shared_rank": "other",
+          "annotation_date": "2026-09-15",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037379345.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_037379345.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Lingula anatina",
+          "assembly": "GCF_051362555.1",
+          "shared_rank": "other",
+          "annotation_date": "2026-08-06",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051362555.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051362555.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Physella acuta",
+          "assembly": "GCF_028476545.2",
+          "shared_rank": "other",
+          "annotation_date": "2026-06-02",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_028476545.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_028476545.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Euprymna scolopes",
+          "assembly": "GCF_053919585.1",
+          "shared_rank": "other",
+          "annotation_date": "2026-02-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053919585.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_053919585.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Berghia stephanieae",
+          "assembly": "GCF_034508935.2",
+          "shared_rank": "other",
+          "annotation_date": "2026-01-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_034508935.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_034508935.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Crassostrea virginica",
+          "assembly": "GCF_053477285.1",
+          "shared_rank": "other",
+          "annotation_date": "2025-12-30",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053477285.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_053477285.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

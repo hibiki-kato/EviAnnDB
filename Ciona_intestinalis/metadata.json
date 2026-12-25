@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Ciona intestinalis",
+    "taxid": 7719,
+    "group": "tunicate"
+  },
+  "annotation": {
+    "file": "Ciona_intestinalis.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 3935767,
+    "sha256": "02fface154077267ed1c2a581da7897c8dc3d2e13c7dfb55ab93d57e9879685e",
+    "checksum_record": "evidence/genome.fna.pseudo_label.gff.gz",
+    "run_log_counts": {
+      "genes": 12531,
+      "protein_coding_genes": 11835,
+      "processed_pseudo_gene_transcripts": 7,
+      "processed_pseudo_genes": 7,
+      "transcripts": 16947,
+      "long_non_coding_rnas": 693,
+      "distinct_proteins": 16053
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Tue Dec 15 12:05:17 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "environment",
+      "hisat2": "environment"
+    },
+    "log_sha256": "453caa64436eac6ec7a2473b45b45195177ea212fb9c29b0be20af0e63c84ea4",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_018327825.1",
+      "name": "ASM1832782v2",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018327825.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_018327825.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "583f8acf7c5e659bfcf36765ccb680e70c25387f3a885224babcb9e26fa917a6"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "DRR538485",
+          "study": "PRJDB16579",
+          "sample": "SAMD00641846",
+          "tissue": "blood",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 59916473,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/DRR538485",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR538485/DRR538485"
+        },
+        {
+          "order": 2,
+          "run": "SRR26963721",
+          "study": "PRJNA1045840",
+          "sample": "SAMN38455732",
+          "tissue": "Pharynx_CiEMa_8h",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 54998197,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR26963721",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR26963721/SRR26963721"
+        },
+        {
+          "order": 3,
+          "run": "ERR12072609",
+          "study": "PRJEB66283",
+          "sample": "SAMEA114409531",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 29725827,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/ERR12072609",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR12072609/ERR12072609"
+        },
+        {
+          "order": 4,
+          "run": "DRR327413",
+          "study": "PRJDB12544",
+          "sample": "SAMD00414334",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 55268145,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/DRR327413",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR327413/DRR327413"
+        },
+        {
+          "order": 5,
+          "run": "SRR18365516",
+          "study": "PRJNA725676",
+          "sample": "SAMN26796263",
+          "tissue": "Ciona intestinalis",
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 14194330,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR18365516",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR18365516/SRR18365516"
+        },
+        {
+          "order": 6,
+          "run": "SRR16114577",
+          "study": "PRJNA767259",
+          "sample": "SAMN21895150",
+          "tissue": "larvae",
+          "instrument": "Illumina HiSeq 1500",
+          "read_pairs": 12651660,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR16114577",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR16114577/SRR16114577"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "620d1b4d829569d00ac3dc1fe77ad5bded7d6dd66b8e274fee9d21a172e1b8aa",
+      "records": 109802,
+      "deduplicated_records": 103353,
+      "assemblies": [
+        {
+          "species": "Ciona robusta",
+          "assembly": "GCF_009617815.1",
+          "shared_rank": "genus",
+          "annotation_date": "2026-10-26",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_009617815.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_009617815.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Ascidiella aspersa",
+          "assembly": "GCF_963924565.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-06-08",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963924565.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_963924565.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Ascidia mentula",
+          "assembly": "GCF_947561715.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-04-21",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_947561715.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_947561715.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Corella eumyota",
+          "assembly": "GCF_963082875.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-04-13",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963082875.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_963082875.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phallusia mammillata",
+          "assembly": "GCF_965637545.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-02-20",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_965637545.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_965637545.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

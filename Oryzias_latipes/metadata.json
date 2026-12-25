@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Oryzias latipes",
+    "taxid": 8090,
+    "group": "fish"
+  },
+  "annotation": {
+    "file": "Oryzias_latipes.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 12787248,
+    "sha256": "de5145699ad121da088aacaec70cc6536e838f7676483244b1a1bbd33ad8d58d",
+    "checksum_record": "Oryzias_latipes.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 24554,
+      "protein_coding_genes": 22565,
+      "processed_pseudo_gene_transcripts": 222,
+      "processed_pseudo_genes": 212,
+      "transcripts": 53076,
+      "long_non_coding_rnas": 1803,
+      "distinct_proteins": 42555
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Tue Dec 15 14:34:58 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "environment"
+    },
+    "log_sha256": "5afd3029c8f68f056c0f9d9fd9a0750624a558ea1cc0346d479a0263de80a65b",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_053564925.1",
+      "name": "Olatipes_Hd-rR_3.1",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053564925.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_053564925.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "a5ec63e30ca21750fb3a491204fa965c70a6572ea0dccbf66e803d43dacdb520"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR37979557",
+          "study": "PRJNA1450037",
+          "sample": "SAMN57140976",
+          "tissue": "Liver",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 47363123,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR37979557",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37979557/SRR37979557"
+        },
+        {
+          "order": 2,
+          "run": "DRR1265200",
+          "study": "PRJDB45957",
+          "sample": "SAMD02120413",
+          "tissue": "whole embryo",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 59335113,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/DRR1265200",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1265200/DRR1265200"
+        },
+        {
+          "order": 3,
+          "run": "SRR38260706",
+          "study": "PRJNA1457516",
+          "sample": "SAMN57464670",
+          "tissue": "Oocyte",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 34545910,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR38260706",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38260706/SRR38260706"
+        },
+        {
+          "order": 4,
+          "run": "ERR17894489",
+          "study": "PRJEB126963",
+          "sample": "SAMEA123467114",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 28637699,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/ERR17894489",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR17894489/ERR17894489"
+        },
+        {
+          "order": 5,
+          "run": "SRR35497180",
+          "study": "PRJNA1330764",
+          "sample": "SAMN51587537",
+          "tissue": "testis",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 25492040,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35497180",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35497180/SRR35497180"
+        },
+        {
+          "order": 6,
+          "run": "SRR34317081",
+          "study": "PRJNA1284747",
+          "sample": "SAMN49730765",
+          "tissue": "testis",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 46472412,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR34317081",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR34317081/SRR34317081"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "caf71c805184417ad65623ab44d2be3cae64874edd1ff85fe5954e527610cd62",
+      "records": 500531,
+      "deduplicated_records": 423612,
+      "assemblies": [
+        {
+          "species": "Oryzias melastigma",
+          "assembly": "GCF_002922805.2",
+          "shared_rank": "genus",
+          "annotation_date": "2020-09-24",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002922805.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002922805.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Cololabis saira",
+          "assembly": "GCF_033807715.1",
+          "shared_rank": "order",
+          "annotation_date": "2023-12-20",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_033807715.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_033807715.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Poecilia mexicana",
+          "assembly": "GCF_051168715.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-08-26",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051168715.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051168715.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Poecilia reticulata",
+          "assembly": "GCF_904066995.2",
+          "shared_rank": "class",
+          "annotation_date": "2026-03-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_904066995.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_904066995.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Telmatherina bonti",
+          "assembly": "GCF_933228915.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-09-25",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_933228915.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_933228915.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Xiphophorus couchianus",
+          "assembly": "GCF_001444195.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-07-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001444195.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001444195.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Odontesthes bonariensis",
+          "assembly": "GCF_027942865.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-07-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_027942865.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_027942865.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Xiphophorus hellerii",
+          "assembly": "GCF_003331165.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-07-09",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003331165.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_003331165.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Poecilia formosa",
+          "assembly": "GCF_000485575.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-06-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000485575.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000485575.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Austrofundulus limnaeus",
+          "assembly": "GCF_001266775.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-06-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001266775.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001266775.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Poecilia latipinna",
+          "assembly": "GCF_001443285.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-06-12",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001443285.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001443285.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Leuresthes tenuis",
+          "assembly": "GCF_036924035.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-03-20",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036924035.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_036924035.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

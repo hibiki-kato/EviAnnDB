@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Neurospora crassa",
+    "taxid": 5141,
+    "group": "fungus"
+  },
+  "annotation": {
+    "file": "Neurospora_crassa.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 1641977,
+    "sha256": "15ee9284398699166066e5f025ab10db4666b5904c9ef1db8baf2619332f2663",
+    "checksum_record": "Neurospora_crassa.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 10233,
+      "protein_coding_genes": 9701,
+      "processed_pseudo_gene_transcripts": 0,
+      "processed_pseudo_genes": 0,
+      "transcripts": 15528,
+      "long_non_coding_rnas": 537,
+      "distinct_proteins": 12176
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Wed Dec 16 00:08:29 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "environment"
+    },
+    "log_sha256": "7b28921af8934e2ac54f6ec04204f8dc3e0cd387f6c70f8c88bdf0c1a5067af9",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000182925.2",
+      "name": "NC12",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000182925.2/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000182925.2/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "3e93c5ece9a3c46ec185927c3bbe83a50f6fabef9e9c39d9e006d70bf73794b8"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR33994706",
+          "study": "PRJNA1277351",
+          "sample": "SAMN49107141",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 30680987,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33994706",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33994706/SRR33994706"
+        },
+        {
+          "order": 2,
+          "run": "SRR36559863",
+          "study": "PRJNA1392444",
+          "sample": "SAMN54261641",
+          "tissue": "mycelicum",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 22253461,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36559863",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36559863/SRR36559863"
+        },
+        {
+          "order": 3,
+          "run": "SRR36082093",
+          "study": "PRJNA1362566",
+          "sample": "SAMN53206969",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 22645972,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36082093",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36082093/SRR36082093"
+        },
+        {
+          "order": 4,
+          "run": "SRR36082095",
+          "study": "PRJNA1362481",
+          "sample": "SAMN53206787",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 20201859,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36082095",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36082095/SRR36082095"
+        },
+        {
+          "order": 5,
+          "run": "SRR36082075",
+          "study": "PRJNA1362671",
+          "sample": "SAMN53206718",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 28881520,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36082075",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36082075/SRR36082075"
+        },
+        {
+          "order": 6,
+          "run": "SRR36082086",
+          "study": "PRJNA1362652",
+          "sample": "SAMN53206809",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 23659945,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36082086",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36082086/SRR36082086"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "7858dc02d4bc2eb9878bf5ef43183e9b4cb6e114c86b51198f12eacbf3159f8f",
+      "records": 42384,
+      "deduplicated_records": 41521,
+      "assemblies": [
+        {
+          "species": "Neurospora tetraspora",
+          "assembly": "GCF_033439725.1",
+          "shared_rank": "genus",
+          "annotation_date": "2024-02-06",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_033439725.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_033439725.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Neurospora hispaniola",
+          "assembly": "GCF_033458365.1",
+          "shared_rank": "genus",
+          "annotation_date": "2024-02-06",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_033458365.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_033458365.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Neurospora tetrasperma",
+          "assembly": "GCF_000213175.1",
+          "shared_rank": "genus",
+          "annotation_date": "2023-12-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000213175.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000213175.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Sordaria macrospora",
+          "assembly": "GCF_033870435.1",
+          "shared_rank": "family",
+          "annotation_date": "2024-06-26",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_033870435.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_033870435.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

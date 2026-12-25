@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Canis lupus familiaris",
+    "taxid": 9615,
+    "group": "mammal"
+  },
+  "annotation": {
+    "file": "Canis_lupus_familiaris.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 15623287,
+    "sha256": "55b290522d8d87a540e0b7e14e9d4d83ae796c17f370f508fa61d65761ec3d89",
+    "checksum_record": "evidence/genome.fna.pseudo_label.gff.gz",
+    "run_log_counts": {
+      "genes": 21041,
+      "protein_coding_genes": 20002,
+      "processed_pseudo_gene_transcripts": 393,
+      "processed_pseudo_genes": 359,
+      "transcripts": 73198,
+      "long_non_coding_rnas": 691,
+      "distinct_proteins": 58240
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Mon Dec 14 12:58:16 EST 2026",
+    "threads": 16,
+    "threads_source": "last_eviann_start_log",
+    "first_hisat2_threads": null,
+    "dependency_check": {
+      "miniprot": "environment",
+      "hisat2": "environment"
+    },
+    "log_sha256": "0b369baafa386679393a5c2504c2b27d3dff9314dab85f528ba03c63a30217c0",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_011100685.1",
+      "name": "UU_Cfam_GSD_1.0",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_011100685.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_011100685.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "dd2ca11e6b23ba894890d5d4ff93c6df95677cb9fe42d15ec0df3f04502045bc"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR39067719",
+          "study": "PRJNA1476529",
+          "sample": "SAMN60716878",
+          "tissue": "whole blood",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 44525789,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR39067719",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39067719/SRR39067719"
+        },
+        {
+          "order": 2,
+          "run": "SRR38396338",
+          "study": "PRJNA1462400",
+          "sample": "SAMN58811978",
+          "tissue": "canine normal brain",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 51931718,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR38396338",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38396338/SRR38396338"
+        },
+        {
+          "order": 3,
+          "run": "SRR35857663",
+          "study": "PRJNA1328388",
+          "sample": "SAMN51698445",
+          "tissue": "Lung explant",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 52159069,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35857663",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35857663/SRR35857663"
+        },
+        {
+          "order": 4,
+          "run": "SRR37106996",
+          "study": "PRJNA1418714",
+          "sample": "SAMN55061436",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 59220308,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR37106996",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37106996/SRR37106996"
+        },
+        {
+          "order": 5,
+          "run": "SRR41020633",
+          "study": "PRJNA1539906",
+          "sample": "SAMN63996328",
+          "tissue": "healthy liver organoid",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 30872888,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41020633",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41020633/SRR41020633"
+        },
+        {
+          "order": 6,
+          "run": "SRR40126591",
+          "study": "PRJNA1511472",
+          "sample": "SAMN62356430",
+          "tissue": "kidney tubule",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 55145719,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR40126591",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40126591/SRR40126591"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "7923297b62bc7fa981e8051cb65380f4bd26376fcf8000325b51dab884fb65c1",
+      "records": 245869,
+      "deduplicated_records": 155063,
+      "assemblies": [
+        {
+          "species": "Canis aureus",
+          "assembly": "GCF_053574225.2",
+          "shared_rank": "genus",
+          "annotation_date": "2026-10-23",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053574225.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_053574225.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Vulpes vulpes",
+          "assembly": "GCF_048418805.1",
+          "shared_rank": "family",
+          "annotation_date": "2025-03-26",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_048418805.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_048418805.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Nyctereutes procyonoides",
+          "assembly": "GCF_905146905.1",
+          "shared_rank": "family",
+          "annotation_date": "2023-04-13",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_905146905.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_905146905.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Vulpes lagopus",
+          "assembly": "GCF_018345385.1",
+          "shared_rank": "family",
+          "annotation_date": "2021-05-19",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018345385.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_018345385.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

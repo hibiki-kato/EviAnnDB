@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Physcomitrium patens",
+    "taxid": 3218,
+    "group": "plant"
+  },
+  "annotation": {
+    "file": "Physcomitrium_patens.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 6707724,
+    "sha256": "4fe3eacce11c92eb760c40b07eb104f335bd524f5cd7ff598332351a2c8261e5",
+    "checksum_record": "Physcomitrium_patens.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 18001,
+      "protein_coding_genes": 13948,
+      "processed_pseudo_gene_transcripts": 119,
+      "processed_pseudo_genes": 107,
+      "transcripts": 37630,
+      "long_non_coding_rnas": 4197,
+      "distinct_proteins": 23791
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Wed Dec 16 19:48:22 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "83f43d6a9692d3501fc79c1131556879dfe888261adc3276e529ff90e2403d44",
+    "warnings": [
+      "BLASTP aborted during annotation."
+    ],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_059467195.1",
+      "name": "ASM5946719v1",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059467195.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059467195.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "e242682efc8b22e306eefa6ae37d535790ad2c3cb435972971dac540384a0a99"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR37965241",
+          "study": "PRJNA1449761",
+          "sample": "SAMN57131031",
+          "tissue": "Gametophore bud tissue teased out from 16-day old pplhp1 mutant Physcomitrium plants, biological replicate 2",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 57565305,
+          "hisat2_mode": "default",
+          "aligned_percent": 48.98,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR37965241",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37965241/SRR37965241"
+        },
+        {
+          "order": 2,
+          "run": "SRR35934876",
+          "study": "PRJNA1356368",
+          "sample": "SAMN53057128",
+          "tissue": "Protonemata",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 11918300,
+          "hisat2_mode": "default",
+          "aligned_percent": 86.16,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35934876",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35934876/SRR35934876"
+        },
+        {
+          "order": 3,
+          "run": "SRR34570251",
+          "study": "PRJNA1292812",
+          "sample": "SAMN50006450",
+          "tissue": "Protonemata_WT1",
+          "instrument": "Illumina HiSeq X",
+          "read_pairs": 27513698,
+          "hisat2_mode": "default",
+          "aligned_percent": 85.03,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR34570251",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR34570251/SRR34570251"
+        },
+        {
+          "order": 4,
+          "run": "SRR28928229",
+          "study": "PRJNA1108707",
+          "sample": "SAMN41251374",
+          "tissue": "seedlings",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 47774123,
+          "hisat2_mode": "default",
+          "aligned_percent": 80.01,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR28928229",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR28928229/SRR28928229"
+        },
+        {
+          "order": 5,
+          "run": "SRR33963261",
+          "study": "PRJNA1276080",
+          "sample": "SAMN49038962",
+          "tissue": "Physcomitrium patens chloronema",
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 16493591,
+          "hisat2_mode": "default",
+          "aligned_percent": 45.5,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33963261",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33963261/SRR33963261"
+        },
+        {
+          "order": 6,
+          "run": "ERR14827905",
+          "study": "PRJEB88216",
+          "sample": "SAMEA117985283",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 16712934,
+          "hisat2_mode": "default",
+          "aligned_percent": 96.83,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/ERR14827905",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR14827905/ERR14827905"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "a918af0e8336ff5d8aa51a23ccfa70bd8c56e709dde24c353a7feaff3048bde9",
+      "records": 615948,
+      "deduplicated_records": 472335,
+      "assemblies": [
+        {
+          "species": "Wollemia nobilis",
+          "assembly": "GCF_028583015.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-11-19",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_028583015.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_028583015.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Brasenia schreberi",
+          "assembly": "GCF_057512225.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-11-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_057512225.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_057512225.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Nymphaea micrantha",
+          "assembly": "GCF_059791555.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-11-12",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059791555.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059791555.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Taxus baccata",
+          "assembly": "GCF_982231675.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-11-12",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_982231675.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_982231675.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Benincasa hispida",
+          "assembly": "GCF_027475165.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-11-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_027475165.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_027475165.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phaseolus vulgaris",
+          "assembly": "GCF_051622355.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-11-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051622355.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051622355.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Punica granatum",
+          "assembly": "GCF_059994275.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-11-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059994275.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059994275.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Theobroma umbraticum",
+          "assembly": "GCF_002168275.2",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002168275.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002168275.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Nuphar pumila",
+          "assembly": "GCF_984573655.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-28",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_984573655.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_984573655.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phoenix dactylifera",
+          "assembly": "GCF_051530095.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-22",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051530095.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051530095.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Cupressus sempervirens",
+          "assembly": "GCF_028749045.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-21",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_028749045.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_028749045.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Jatropha curcas",
+          "assembly": "GCF_041381405.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-21",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041381405.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_041381405.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

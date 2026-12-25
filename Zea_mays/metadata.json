@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Zea mays",
+    "taxid": 4577,
+    "group": "plant"
+  },
+  "annotation": {
+    "file": "Zea_mays.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 9522266,
+    "sha256": "08721797293c71ec480d925670df5c65be2f9877de26f5bb7b798521bd64d9b4",
+    "checksum_record": "evidence/genome.fna.pseudo_label.gff.gz",
+    "run_log_counts": {
+      "genes": 35405,
+      "protein_coding_genes": 32234,
+      "processed_pseudo_gene_transcripts": 532,
+      "processed_pseudo_genes": 514,
+      "transcripts": 59348,
+      "long_non_coding_rnas": 2717,
+      "distinct_proteins": 45677
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Tue Dec 15 01:20:49 EST 2026",
+    "threads": 16,
+    "threads_source": "last_eviann_start_log",
+    "first_hisat2_threads": null,
+    "dependency_check": {
+      "miniprot": "environment",
+      "hisat2": "environment"
+    },
+    "log_sha256": "67a9eeaa89796f40f520ecee44de497b191c5bcab206c898e5d2d92d021333ce",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_902167145.1",
+      "name": "Zm-B73-REFERENCE-NAM-5.0",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902167145.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_902167145.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "e2e797fea56b85848f4720a457ff643d93b8942d235253e5c597d47c847b279f"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR41967998",
+          "study": "PRJNA1566808",
+          "sample": "SAMN65695354",
+          "tissue": "root tissue",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 22415388,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41967998",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41967998/SRR41967998"
+        },
+        {
+          "order": 2,
+          "run": "SRR41595424",
+          "study": "PRJNA1557971",
+          "sample": "SAMN64721457",
+          "tissue": "7d first node",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 37496010,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41595424",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41595424/SRR41595424"
+        },
+        {
+          "order": 3,
+          "run": "SRR40329309",
+          "study": "PRJNA1518008",
+          "sample": "SAMN62676542",
+          "tissue": "leaf",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 21186433,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR40329309",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40329309/SRR40329309"
+        },
+        {
+          "order": 4,
+          "run": "SRR31821610",
+          "study": "PRJNA1202507",
+          "sample": "SAMN45959783",
+          "tissue": "Root",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 24188341,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR31821610",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR31821610/SRR31821610"
+        },
+        {
+          "order": 5,
+          "run": "SRR31197123",
+          "study": "PRJNA1181013",
+          "sample": "SAMN44535686",
+          "tissue": "immature ear",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 59237138,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR31197123",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR31197123/SRR31197123"
+        }
+      ],
+      "selected_but_not_used": [
+        "ERR15983470"
+      ]
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "b014a0fb06ad53ee85b0f8acfbfa9f23281ebe9e60a7f9e5373b8690d97a5ee9",
+      "records": 787287,
+      "deduplicated_records": 627301,
+      "assemblies": [
+        {
+          "species": "Miscanthus floridulus",
+          "assembly": "GCF_019320115.1",
+          "shared_rank": "family",
+          "annotation_date": "2024-07-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019320115.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_019320115.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Sorghum bicolor",
+          "assembly": "GCF_000003195.3",
+          "shared_rank": "family",
+          "annotation_date": "2017-06-02",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000003195.3/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000003195.3/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Setaria viridis",
+          "assembly": "GCF_005286985.2",
+          "shared_rank": "family",
+          "annotation_date": "2025-03-14",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_005286985.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_005286985.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Panicum virgatum",
+          "assembly": "GCF_016808335.1",
+          "shared_rank": "family",
+          "annotation_date": "2021-03-03",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_016808335.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_016808335.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Panicum hallii",
+          "assembly": "GCF_002211085.1",
+          "shared_rank": "family",
+          "annotation_date": "2018-07-25",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002211085.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002211085.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Setaria italica",
+          "assembly": "GCF_000263155.2",
+          "shared_rank": "family",
+          "annotation_date": "2017-10-11",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000263155.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000263155.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phragmites australis",
+          "assembly": "GCF_958298935.1",
+          "shared_rank": "family",
+          "annotation_date": "2024-01-11",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_958298935.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_958298935.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Triticum urartu",
+          "assembly": "GCF_056163025.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-08-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_056163025.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_056163025.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Triticum dicoccoides",
+          "assembly": "GCF_002162155.2",
+          "shared_rank": "family",
+          "annotation_date": "2026-05-26",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002162155.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002162155.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aegilops tauschii",
+          "assembly": "GCF_002575655.3",
+          "shared_rank": "family",
+          "annotation_date": "2025-04-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002575655.3/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002575655.3/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Triticum aestivum",
+          "assembly": "GCF_018294505.1",
+          "shared_rank": "family",
+          "annotation_date": "2025-04-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018294505.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_018294505.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Lolium perenne",
+          "assembly": "GCF_019359855.2",
+          "shared_rank": "family",
+          "annotation_date": "2025-02-27",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019359855.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_019359855.2/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

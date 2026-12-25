@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Musca domestica",
+    "taxid": 7370,
+    "group": "insect"
+  },
+  "annotation": {
+    "file": "Musca_domestica.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 4211229,
+    "sha256": "2bda11aea5a4833a0b275ca7203ba14bcc910b384f2ecf68da5ca9c9bcc911cb",
+    "checksum_record": "Musca_domestica.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 17125,
+      "protein_coding_genes": 15776,
+      "processed_pseudo_gene_transcripts": 269,
+      "processed_pseudo_genes": 256,
+      "transcripts": 28975,
+      "long_non_coding_rnas": 1108,
+      "distinct_proteins": 22129
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../software/versions.json",
+    "started": "Thu Dec 17 20:42:46 EST 2026",
+    "threads": 16,
+    "threads_source": "last_eviann_start_log",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "62e78cb5630c7357ca1c2c0c925c167a415104d2c5248ddeccefe38bc095d602",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": [
+      "Some RNA runs used --no-temp-splicesite. See inputs.rna.runs."
+    ]
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_030504385.1",
+      "name": "Musca_domestica.polishedcontigs.V.1.1",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030504385.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_030504385.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "8cfa25b1485aabb3bcbcb3801bdf66ca4bb557bdb775c6b0e0bcd4a909bd2d76"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR19749560",
+          "study": "PRJNA848281",
+          "sample": "SAMN28991578",
+          "tissue": "Full body",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 24908223,
+          "hisat2_mode": "default",
+          "aligned_percent": 84.32,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR19749560",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR19749560/SRR19749560"
+        },
+        {
+          "order": 2,
+          "run": "SRR29263971",
+          "study": "PRJNA1119442",
+          "sample": "SAMN41656342",
+          "tissue": "Salivary gland",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 29555735,
+          "hisat2_mode": "default",
+          "aligned_percent": 25.22,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR29263971",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR29263971/SRR29263971"
+        },
+        {
+          "order": 3,
+          "run": "SRR33222134",
+          "study": "PRJNA1252960",
+          "sample": "SAMN48062393",
+          "tissue": "The whole",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 29504216,
+          "hisat2_mode": "default",
+          "aligned_percent": 74.72,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33222134",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33222134/SRR33222134"
+        },
+        {
+          "order": 4,
+          "run": "SRR27790089",
+          "study": "PRJNA1069685",
+          "sample": "SAMN39620429",
+          "tissue": "whole fly",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 32268561,
+          "hisat2_mode": "default",
+          "aligned_percent": 88.15,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR27790089",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27790089/SRR27790089"
+        },
+        {
+          "order": 5,
+          "run": "SRR19347641",
+          "study": "PRJNA841226",
+          "sample": "SAMN28577679",
+          "tissue": "whole-body",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 38911201,
+          "hisat2_mode": "--no-temp-splicesite",
+          "aligned_percent": 73.03,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR19347641",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR19347641/SRR19347641"
+        },
+        {
+          "order": 6,
+          "run": "SRR30229931",
+          "study": "PRJNA1147892",
+          "sample": "SAMN43173781",
+          "tissue": "Whole worm",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 27123307,
+          "hisat2_mode": "default",
+          "aligned_percent": 79.41,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR30229931",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR30229931/SRR30229931"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "8d3f6321d55956bd91151eb8c6be85b099dab8389a0e8a5588a41e3cfd6577a9",
+      "records": 107311,
+      "deduplicated_records": 80848,
+      "assemblies": [
+        {
+          "species": "Musca autumnalis",
+          "assembly": "GCF_047663935.1",
+          "shared_rank": "genus",
+          "annotation_date": "2025-05-09",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_047663935.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_047663935.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Musca vetustissima",
+          "assembly": "GCF_032173495.1",
+          "shared_rank": "genus",
+          "annotation_date": "2023-11-30",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_032173495.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_032173495.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Haematobia irritans",
+          "assembly": "GCF_050003625.1",
+          "shared_rank": "family",
+          "annotation_date": "2025-07-11",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_050003625.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_050003625.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Stomoxys calcitrans",
+          "assembly": "GCF_963082655.1",
+          "shared_rank": "family",
+          "annotation_date": "2023-08-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963082655.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_963082655.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}
