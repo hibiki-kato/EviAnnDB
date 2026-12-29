@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Phaeodactylum tricornutum",
+    "taxid": 2850,
+    "group": "diatom"
+  },
+  "annotation": {
+    "file": "Phaeodactylum_tricornutum.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 801145,
+    "sha256": "0a54c649f1758561d89b1549a88eb6bbdaacb4a0f77aa04fe744c7dfe6967377",
+    "checksum_record": "Phaeodactylum_tricornutum.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 6717,
+      "protein_coding_genes": 6527,
+      "processed_pseudo_gene_transcripts": 9,
+      "processed_pseudo_genes": 7,
+      "transcripts": 8651,
+      "long_non_coding_rnas": 187,
+      "distinct_proteins": 7214
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Fri Dec 18 11:30:20 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "97b79f6d32b862491c07d400a37a9c21b2c34eeaf429dde2bde2e7776abafcdf",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000150955.2",
+      "name": "ASM15095v2",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000150955.2/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000150955.2/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "7d5140bfd2aeb56c168ffd45184964809ef6398231046b938fa8d09cb563bd37"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR41009865",
+          "study": "PRJNA1538998",
+          "sample": "SAMN63983092",
+          "tissue": "Cells",
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 23895112,
+          "hisat2_mode": "default",
+          "aligned_percent": 94.82,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41009865",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41009865/SRR41009865"
+        },
+        {
+          "order": 2,
+          "run": "ERR14295174",
+          "study": "PRJEB85649",
+          "sample": "SAMEA117668699",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 25228357,
+          "hisat2_mode": "default",
+          "aligned_percent": 95.2,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/ERR14295174",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR14295174/ERR14295174"
+        },
+        {
+          "order": 3,
+          "run": "SRR34216209",
+          "study": "PRJNA1280653",
+          "sample": "SAMN49528063",
+          "tissue": null,
+          "instrument": "HiSeq X Ten",
+          "read_pairs": 24450605,
+          "hisat2_mode": "default",
+          "aligned_percent": 94.76,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR34216209",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR34216209/SRR34216209"
+        },
+        {
+          "order": 4,
+          "run": "SRR29636856",
+          "study": "PRJNA1129340",
+          "sample": "SAMN42151062",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 39301438,
+          "hisat2_mode": "default",
+          "aligned_percent": 94.39,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR29636856",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR29636856/SRR29636856"
+        },
+        {
+          "order": 5,
+          "run": "SRR37898335",
+          "study": "PRJNA1446971",
+          "sample": "SAMN56884847",
+          "tissue": "missing",
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 24846351,
+          "hisat2_mode": "default",
+          "aligned_percent": 84.55,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR37898335",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37898335/SRR37898335"
+        },
+        {
+          "order": 6,
+          "run": "SRR38809351",
+          "study": "PRJNA1469760",
+          "sample": "SAMN60374036",
+          "tissue": "whole cells",
+          "instrument": "Illumina HiSeq X",
+          "read_pairs": 23527584,
+          "hisat2_mode": "default",
+          "aligned_percent": 90.71,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR38809351",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38809351/SRR38809351"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "494432f1b95f4f9c983d501635a323e9ef3b9e5f62064de462ba8883c56ca3e5",
+      "records": 26654,
+      "deduplicated_records": 26249,
+      "assemblies": [
+        {
+          "species": "Thalassiosira pseudonana",
+          "assembly": "GCF_000149405.2",
+          "shared_rank": "phylum",
+          "annotation_date": "2017-06-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000149405.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000149405.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Microchloropsis gaditana",
+          "assembly": "GCF_000240725.1",
+          "shared_rank": "other",
+          "annotation_date": "2015-04-07",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000240725.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000240725.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aureococcus anophagefferens",
+          "assembly": "GCF_000186865.1",
+          "shared_rank": "other",
+          "annotation_date": "2014-09-04",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000186865.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000186865.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

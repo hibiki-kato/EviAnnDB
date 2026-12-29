@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Penaeus vannamei",
+    "taxid": 6689,
+    "group": "crustacean"
+  },
+  "annotation": {
+    "file": "Penaeus_vannamei.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 5652566,
+    "sha256": "1ae6e09e231884e98b9a3534af9f20ac752b64083881642bfc3b334021196918",
+    "checksum_record": "Penaeus_vannamei.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 15803,
+      "protein_coding_genes": 15244,
+      "processed_pseudo_gene_transcripts": 73,
+      "processed_pseudo_genes": 73,
+      "transcripts": 29815,
+      "long_non_coding_rnas": 493,
+      "distinct_proteins": 24921
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Thu Dec 17 12:19:06 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "70d9f4fc39f127dfbd280de012de545da235c74aa51848f57831b97e70e7793c",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_042767895.1",
+      "name": "ASM4276789v1",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_042767895.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_042767895.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "688f0b42b1266ab8ab7e88cea27b5b145ab6632c831d19e81ca6579af6533407"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR41751429",
+          "study": "PRJNA1561649",
+          "sample": "SAMN65293056",
+          "tissue": "whole organism",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 25837821,
+          "hisat2_mode": "default",
+          "aligned_percent": 89.26,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41751429",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41751429/SRR41751429"
+        },
+        {
+          "order": 2,
+          "run": "SRR39714156",
+          "study": "PRJNA1497510",
+          "sample": "SAMN61807255",
+          "tissue": "hepatopancreas",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 27569212,
+          "hisat2_mode": "default",
+          "aligned_percent": 87.21,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR39714156",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39714156/SRR39714156"
+        },
+        {
+          "order": 3,
+          "run": "SRR35819935",
+          "study": "PRJNA1346709",
+          "sample": "SAMN52839853",
+          "tissue": "Hepatopancreas",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 22977758,
+          "hisat2_mode": "default",
+          "aligned_percent": 86.32,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35819935",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35819935/SRR35819935"
+        },
+        {
+          "order": 4,
+          "run": "SRR36744911",
+          "study": "PRJNA1397999",
+          "sample": "SAMN54501304",
+          "tissue": "Hepatopancreas",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 20322613,
+          "hisat2_mode": "default",
+          "aligned_percent": 87.85,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36744911",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36744911/SRR36744911"
+        },
+        {
+          "order": 5,
+          "run": "SRR35758266",
+          "study": "PRJNA1338690",
+          "sample": "SAMN52483507",
+          "tissue": "hepatopancreas",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 25065767,
+          "hisat2_mode": "default",
+          "aligned_percent": 84.14,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35758266",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35758266/SRR35758266"
+        },
+        {
+          "order": 6,
+          "run": "SRR35570413",
+          "study": "PRJNA1333437",
+          "sample": "SAMN51795695",
+          "tissue": "gill",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 27688178,
+          "hisat2_mode": "default",
+          "aligned_percent": 90.05,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35570413",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35570413/SRR35570413"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "6569f181e2d2607728af3b5595ae45c5fd4efd5c18ee528f6d06f688b3285f0f",
+      "records": 142117,
+      "deduplicated_records": 119071,
+      "assemblies": [
+        {
+          "species": "Penaeus japonicus",
+          "assembly": "GCF_977035675.1",
+          "shared_rank": "genus",
+          "annotation_date": "2026-07-27",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_977035675.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_977035675.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Penaeus indicus",
+          "assembly": "GCF_018983055.1",
+          "shared_rank": "genus",
+          "annotation_date": "2024-02-23",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018983055.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_018983055.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Penaeus chinensis",
+          "assembly": "GCF_019202785.1",
+          "shared_rank": "genus",
+          "annotation_date": "2022-04-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019202785.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_019202785.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Penaeus monodon",
+          "assembly": "GCF_015228065.2",
+          "shared_rank": "genus",
+          "annotation_date": "2020-11-24",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_015228065.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_015228065.2/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

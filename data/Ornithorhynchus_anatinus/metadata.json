@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Ornithorhynchus anatinus",
+    "taxid": 9258,
+    "group": "mammal"
+  },
+  "annotation": {
+    "file": "Ornithorhynchus_anatinus.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 8097647,
+    "sha256": "c7380e6d80c186277a30bf0874eee9231f37850538a44bd3555a016af5381914",
+    "checksum_record": "Ornithorhynchus_anatinus.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 15342,
+      "protein_coding_genes": 15201,
+      "processed_pseudo_gene_transcripts": 26,
+      "processed_pseudo_genes": 26,
+      "transcripts": 33933,
+      "long_non_coding_rnas": 116,
+      "distinct_proteins": 28548
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Thu Dec 17 01:32:15 EST 2026",
+    "threads": 16,
+    "threads_source": "last_eviann_start_log",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "42fb2fc0a6d8f28d145c3473837868dbbf930dd3036ccfac43da1fcc52fa9056",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_004115215.2",
+      "name": "mOrnAna1.pri.v4",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004115215.2/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_004115215.2/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "cb83ad0cb0219dd54c81897745897c1bdaa3dafc64739d871d4f48964b7dc0bc"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR23268361",
+          "study": "PRJNA929280",
+          "sample": "SAMN32954941",
+          "tissue": "fibroblast",
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 42072148,
+          "hisat2_mode": "default",
+          "aligned_percent": 91.72,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR23268361",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR23268361/SRR23268361"
+        },
+        {
+          "order": 2,
+          "run": "SRR23268362",
+          "study": "PRJNA929280",
+          "sample": "SAMN32954940",
+          "tissue": "fibroblast",
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 27485388,
+          "hisat2_mode": "default",
+          "aligned_percent": 92.33,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR23268362",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR23268362/SRR23268362"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "19ab1e7019b4fc422ef7191ac42514a3f9540d55a3f436a496f88fdb2d6cd4c8",
+      "records": 724397,
+      "deduplicated_records": 547612,
+      "assemblies": [
+        {
+          "species": "Tachyglossus aculeatus",
+          "assembly": "GCF_015852505.1",
+          "shared_rank": "order",
+          "annotation_date": "2020-12-28",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_015852505.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_015852505.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Nomascus leucogenys",
+          "assembly": "GCF_040113115.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040113115.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_040113115.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phoca vitulina",
+          "assembly": "GCF_988265205.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_988265205.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_988265205.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Myotis daubentonii",
+          "assembly": "GCF_963259705.2",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963259705.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_963259705.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Microtus ochrogaster",
+          "assembly": "GCF_984569965.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-12",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_984569965.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_984569965.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Homo sapiens",
+          "assembly": "GCF_000001405.40",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-07",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000001405.40/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Megascapheus bottae",
+          "assembly": "GCF_031878675.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-06",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_031878675.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_031878675.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Furipterus horrens",
+          "assembly": "GCF_987537825.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_987537825.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_987537825.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Canis aureus",
+          "assembly": "GCF_053574225.2",
+          "shared_rank": "class",
+          "annotation_date": "2026-10-23",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053574225.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_053574225.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Delphinapterus leucas",
+          "assembly": "GCF_059928025.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-10-21",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059928025.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059928025.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Oryctolagus cuniculus",
+          "assembly": "GCF_051225735.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-10-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051225735.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051225735.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Moschus berezovskii",
+          "assembly": "GCF_049115385.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-15",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049115385.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_049115385.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

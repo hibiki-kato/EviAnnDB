@@ -1,0 +1,29 @@
+name: Watch EviAnn releases
+on:
+  schedule:
+    - cron: "29 10 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: eviann-release-watch
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          latest=$(gh api repos/alekseyzimin/EviAnn_release/releases/latest --jq .tag_name)
+          seen=$(jq -r .eviann.latest_release_reviewed versions.json)
+          [ "$latest" != "$seen" ] || exit 0
+          title="EviAnn release $latest is available"
+          titles=$(gh issue list --state all --limit 200 --json title --jq '.[].title')
+          if grep -qxF "$title" <<< "$titles"; then exit 0; fi
+          gh issue create --title "$title" --assignee "$GITHUB_REPOSITORY_OWNER" --body "https://github.com/alekseyzimin/EviAnn_release/releases/tag/$latest
+
+          The annotations were built with the version in versions.json. After reviewing this release, set latest_release_reviewed to $latest."

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Populus trichocarpa",
+    "taxid": 3694,
+    "group": "plant"
+  },
+  "annotation": {
+    "file": "Populus_trichocarpa.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 8797218,
+    "sha256": "0efe97ef72621d15eb7ecaffc9fb9c6f10261612df72f2676a25d2bb1960b65f",
+    "checksum_record": "Populus_trichocarpa.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 29901,
+      "protein_coding_genes": 29095,
+      "processed_pseudo_gene_transcripts": 95,
+      "processed_pseudo_genes": 88,
+      "transcripts": 53689,
+      "long_non_coding_rnas": 737,
+      "distinct_proteins": 41769
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Thu Dec 17 17:54:16 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "b2ad026ec8c22004473d2b224d89569a1cb755e0357ea1c77ddcd795313527a3",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000002775.5",
+      "name": "P.trichocarpa_v4.1",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002775.5/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000002775.5/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "b4a800d505ccc9e38e4d13b90f587b8e5f62f527b98f12546b6ad1d045a2d221"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR36765239",
+          "study": "PRJNA1400465",
+          "sample": "SAMN54546301",
+          "tissue": "The 4th stem vascular tissue",
+          "instrument": "Illumina HiSeq 4000",
+          "read_pairs": 48191416,
+          "hisat2_mode": "default",
+          "aligned_percent": 83.1,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36765239",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36765239/SRR36765239"
+        },
+        {
+          "order": 2,
+          "run": "DRR854582",
+          "study": "PRJDB39333",
+          "sample": "SAMD01772941",
+          "tissue": "leaf",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 22417243,
+          "hisat2_mode": "default",
+          "aligned_percent": 88.15,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/DRR854582",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR854582/DRR854582"
+        },
+        {
+          "order": 3,
+          "run": "DRR991620",
+          "study": "PRJDB36327",
+          "sample": "SAMD01888790",
+          "tissue": "shoot",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 30869879,
+          "hisat2_mode": "default",
+          "aligned_percent": 91.28,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/DRR991620",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR991620/DRR991620"
+        },
+        {
+          "order": 4,
+          "run": "SRR37059833",
+          "study": "PRJNA1384201",
+          "sample": "SAMN54150489",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 44145660,
+          "hisat2_mode": "default",
+          "aligned_percent": 81.37,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR37059833",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37059833/SRR37059833"
+        },
+        {
+          "order": 5,
+          "run": "SRR37059675",
+          "study": "PRJNA1385695",
+          "sample": "SAMN54149875",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 28416285,
+          "hisat2_mode": "default",
+          "aligned_percent": 95.85,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR37059675",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37059675/SRR37059675"
+        },
+        {
+          "order": 6,
+          "run": "SRR37059802",
+          "study": "PRJNA1385694",
+          "sample": "SAMN54150703",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 26772021,
+          "hisat2_mode": "default",
+          "aligned_percent": 88.9,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR37059802",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37059802/SRR37059802"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "c55193169373b9951a0a53e1874d948acd22769ee4ee6b1d53977d0152a09e8d",
+      "records": 140450,
+      "deduplicated_records": 115100,
+      "assemblies": [
+        {
+          "species": "Populus euphratica",
+          "assembly": "GCF_000495115.2",
+          "shared_rank": "genus",
+          "annotation_date": "2026-04-24",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000495115.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000495115.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Populus alba",
+          "assembly": "GCF_005239225.2",
+          "shared_rank": "genus",
+          "annotation_date": "2025-04-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_005239225.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_005239225.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Populus nigra",
+          "assembly": "GCF_951802175.1",
+          "shared_rank": "genus",
+          "annotation_date": "2024-01-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_951802175.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_951802175.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Nasonia vitripennis",
+    "taxid": 7425,
+    "group": "insect"
+  },
+  "annotation": {
+    "file": "Nasonia_vitripennis.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 5555424,
+    "sha256": "4aaccdc0832702f07cd327f197a4e3b7af706ded6e62c299dcadf5b2d344d310",
+    "checksum_record": "evidence/genome.fna.pseudo_label.gff.gz",
+    "run_log_counts": {
+      "genes": 11894,
+      "protein_coding_genes": 11327,
+      "processed_pseudo_gene_transcripts": 140,
+      "processed_pseudo_genes": 122,
+      "transcripts": 33244,
+      "long_non_coding_rnas": 447,
+      "distinct_proteins": 22389
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Tue Dec 15 08:34:44 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "environment",
+      "hisat2": "environment"
+    },
+    "log_sha256": "ee2f12107cac96dc949a98316e073915dc3661325e523145b6612a091e9c7297",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_009193385.2",
+      "name": "Nvit_psr_1.1",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_009193385.2/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_009193385.2/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "f9d969ee3d7869941f84d718b628b59f086669628e8e2d835112a51bc04f646a"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR27241324",
+          "study": "PRJNA1054019",
+          "sample": "SAMN38880991",
+          "tissue": "Abdomen",
+          "instrument": "NextSeq 2000",
+          "read_pairs": 10445453,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR27241324",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27241324/SRR27241324"
+        },
+        {
+          "order": 2,
+          "run": "SRR28206088",
+          "study": "PRJNA1083194",
+          "sample": "SAMN40239442",
+          "tissue": "head",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 58585982,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR28206088",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR28206088/SRR28206088"
+        },
+        {
+          "order": 3,
+          "run": "SRR32671114",
+          "study": "PRJNA1235306",
+          "sample": "SAMN47326076",
+          "tissue": "Whole eggs",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 58889980,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR32671114",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR32671114/SRR32671114"
+        },
+        {
+          "order": 4,
+          "run": "SRR30538292",
+          "study": "PRJNA1156350",
+          "sample": "SAMN43490126",
+          "tissue": "Abdomen",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 53048351,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR30538292",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR30538292/SRR30538292"
+        },
+        {
+          "order": 5,
+          "run": "SRR30517418",
+          "study": "PRJNA1155849",
+          "sample": "SAMN43470566",
+          "tissue": "Abdomen",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 58152693,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR30517418",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR30517418/SRR30517418"
+        },
+        {
+          "order": 6,
+          "run": "SRR30477403",
+          "study": "PRJNA1154278",
+          "sample": "SAMN43409959",
+          "tissue": "Head",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 43239116,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR30477403",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR30477403/SRR30477403"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "bb0136dc05e1f6e6ce2156259e06b660f39b81d308923f659ade182814703248",
+      "records": 275101,
+      "deduplicated_records": 222631,
+      "assemblies": [
+        {
+          "species": "Copidosoma floridanum",
+          "assembly": "GCF_036245765.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-10-15",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036245765.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_036245765.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Ceratosolen solmsi",
+          "assembly": "GCF_000503995.2",
+          "shared_rank": "order",
+          "annotation_date": "2026-04-24",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000503995.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000503995.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phymastichus coffea",
+          "assembly": "GCF_024137745.1",
+          "shared_rank": "order",
+          "annotation_date": "2023-08-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_024137745.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_024137745.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Trichogramma pretiosum",
+          "assembly": "GCF_000599845.2",
+          "shared_rank": "order",
+          "annotation_date": "2018-01-04",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000599845.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000599845.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Leptopilina boulardi",
+          "assembly": "GCF_019393585.1",
+          "shared_rank": "order",
+          "annotation_date": "2022-10-21",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019393585.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_019393585.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Belonocnema kinseyi",
+          "assembly": "GCF_010883055.1",
+          "shared_rank": "order",
+          "annotation_date": "2022-02-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_010883055.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_010883055.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Leptopilina heterotoma",
+          "assembly": "GCF_015476425.1",
+          "shared_rank": "order",
+          "annotation_date": "2021-09-03",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_015476425.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_015476425.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Osmia cornuta",
+          "assembly": "GCF_062053318.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-12-04",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_062053318.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_062053318.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Anthophora plumipes",
+          "assembly": "GCF_951804975.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-12-04",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_951804975.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_951804975.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Andrena haemorrhoa",
+          "assembly": "GCF_910592295.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-11-30",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_910592295.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_910592295.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Polistes dominula",
+          "assembly": "GCF_049000335.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-10-01",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049000335.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_049000335.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Pogonomyrmex barbatus",
+          "assembly": "GCF_055798465.1",
+          "shared_rank": "order",
+          "annotation_date": "2026-09-28",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_055798465.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_055798465.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

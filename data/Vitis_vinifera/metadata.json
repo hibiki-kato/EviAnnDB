@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Vitis vinifera",
+    "taxid": 29760,
+    "group": "plant"
+  },
+  "annotation": {
+    "file": "Vitis_vinifera.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 8026471,
+    "sha256": "57770d452b0f99829bbf659b3780572738b453d544b4b83c29c46b74c9d5dd6b",
+    "checksum_record": "Vitis_vinifera.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 22843,
+      "protein_coding_genes": 22202,
+      "processed_pseudo_gene_transcripts": 74,
+      "processed_pseudo_genes": 72,
+      "transcripts": 49065,
+      "long_non_coding_rnas": 577,
+      "distinct_proteins": 37586
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Thu Dec 17 03:27:56 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "19ed3c9180c8442ff41982a7e801e96f71bd5927cdee96edd18257f207ea1acb",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_030704535.1",
+      "name": "ASM3070453v1",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_030704535.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_030704535.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "2b6b3d46d8ad42cef78659d40753fa641c261d14e11ccb0d7ce10bcffc8e6c4c"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR42034681",
+          "study": "PRJNA1569507",
+          "sample": "SAMN52395733",
+          "tissue": "fruit",
+          "instrument": "HiSeq X Ten",
+          "read_pairs": 24558359,
+          "hisat2_mode": "default",
+          "aligned_percent": 90.61,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR42034681",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR42034681/SRR42034681"
+        },
+        {
+          "order": 2,
+          "run": "SRR41993810",
+          "study": "PRJNA1568195",
+          "sample": "SAMN52395477",
+          "tissue": "fruit",
+          "instrument": "HiSeq X Ten",
+          "read_pairs": 24700373,
+          "hisat2_mode": "default",
+          "aligned_percent": 92.49,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41993810",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41993810/SRR41993810"
+        },
+        {
+          "order": 3,
+          "run": "SRR22200952",
+          "study": "PRJNA898660",
+          "sample": "SAMN31620188",
+          "tissue": "berry",
+          "instrument": "Illumina HiSeq 4000",
+          "read_pairs": 26164988,
+          "hisat2_mode": "default",
+          "aligned_percent": 94.66,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR22200952",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR22200952/SRR22200952"
+        },
+        {
+          "order": 4,
+          "run": "SRR40805907",
+          "study": "PRJNA1514221",
+          "sample": "SAMN62485434",
+          "tissue": "berry pericarp",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 23313539,
+          "hisat2_mode": "default",
+          "aligned_percent": 0.64,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR40805907",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40805907/SRR40805907"
+        },
+        {
+          "order": 5,
+          "run": "SRR38610891",
+          "study": "PRJNA1465782",
+          "sample": "SAMN59779416",
+          "tissue": "fruit berry",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 22949686,
+          "hisat2_mode": "default",
+          "aligned_percent": 86.56,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR38610891",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38610891/SRR38610891"
+        },
+        {
+          "order": 6,
+          "run": "SRR36146436",
+          "study": "PRJNA1354258",
+          "sample": "SAMN52942082",
+          "tissue": "Leaves",
+          "instrument": "HiSeq X Ten",
+          "read_pairs": 50748575,
+          "hisat2_mode": "default",
+          "aligned_percent": 88.37,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36146436",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36146436/SRR36146436"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "f6c15fda9d7c9b1bb3a7de7f8feaab974ce3013b8944d05e9e7d2d26543f4a5a",
+      "records": 473994,
+      "deduplicated_records": 390411,
+      "assemblies": [
+        {
+          "species": "Vitis riparia",
+          "assembly": "GCF_004353265.1",
+          "shared_rank": "genus",
+          "annotation_date": "2020-06-01",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004353265.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_004353265.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Benincasa hispida",
+          "assembly": "GCF_027475165.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_027475165.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_027475165.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phaseolus vulgaris",
+          "assembly": "GCF_051622355.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051622355.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051622355.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Punica granatum",
+          "assembly": "GCF_059994275.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-11-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059994275.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059994275.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Theobroma umbraticum",
+          "assembly": "GCF_002168275.2",
+          "shared_rank": "class",
+          "annotation_date": "2026-10-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002168275.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002168275.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Jatropha curcas",
+          "assembly": "GCF_041381405.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-10-21",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041381405.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_041381405.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Durio zibethinus",
+          "assembly": "GCF_047325235.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-10-21",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_047325235.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_047325235.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Urtica dioica",
+          "assembly": "GCF_054948205.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-28",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054948205.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_054948205.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Prunus mume",
+          "assembly": "GCF_029339155.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-24",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029339155.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_029339155.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Theobroma cacao",
+          "assembly": "GCF_053813885.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053813885.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_053813885.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Pyrus communis",
+          "assembly": "GCF_041283825.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_041283825.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_041283825.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Corylus avellana",
+          "assembly": "GCF_965113065.1",
+          "shared_rank": "class",
+          "annotation_date": "2026-09-15",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_965113065.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_965113065.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

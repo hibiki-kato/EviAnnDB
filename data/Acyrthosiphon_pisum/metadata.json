@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Acyrthosiphon pisum",
+    "taxid": 7029,
+    "group": "insect"
+  },
+  "annotation": {
+    "file": "Acyrthosiphon_pisum.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 5716604,
+    "sha256": "15d06b9e93f5908403cc9185bc706c775b8d153d884cc5e6ab375f19cc0af8b1",
+    "checksum_record": "Acyrthosiphon_pisum.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 15484,
+      "protein_coding_genes": 14101,
+      "processed_pseudo_gene_transcripts": 38,
+      "processed_pseudo_genes": 35,
+      "transcripts": 30589,
+      "long_non_coding_rnas": 1396,
+      "distinct_proteins": 22330
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Wed Dec 16 08:02:34 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "environment"
+    },
+    "log_sha256": "c54b88688b7fd15a4b3c59b52534e43a69b4fd8b515dc9ccc7f847e32630e415",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_005508785.2",
+      "name": "pea_aphid_22Mar2018_4r6ur_v2",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_005508785.2/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_005508785.2/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "2ae72926707c350750f8b6beb62e530de58af9436cff53f33da201e9b14caa1c"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR40983861",
+          "study": "PRJNA1538179",
+          "sample": "SAMN63815058",
+          "tissue": "whole body",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 21317789,
+          "hisat2_mode": "default",
+          "aligned_percent": 93.1,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR40983861",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40983861/SRR40983861"
+        },
+        {
+          "order": 2,
+          "run": "SRR37227778",
+          "study": "PRJNA1423437",
+          "sample": "SAMN55346104",
+          "tissue": "whole body",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 44740311,
+          "hisat2_mode": "default",
+          "aligned_percent": 87.4,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR37227778",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37227778/SRR37227778"
+        },
+        {
+          "order": 3,
+          "run": "SRR33974402",
+          "study": "PRJNA1276590",
+          "sample": "SAMN49077939",
+          "tissue": "whole body",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 52071152,
+          "hisat2_mode": "default",
+          "aligned_percent": 85.5,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33974402",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33974402/SRR33974402"
+        },
+        {
+          "order": 4,
+          "run": "SRR36435220",
+          "study": "PRJNA1380473",
+          "sample": "SAMN53911915",
+          "tissue": "whole body",
+          "instrument": "Illumina HiSeq 3000",
+          "read_pairs": 32991813,
+          "hisat2_mode": "default",
+          "aligned_percent": 90.7,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR36435220",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR36435220/SRR36435220"
+        },
+        {
+          "order": 5,
+          "run": "SRR31845207",
+          "study": "PRJNA1203963",
+          "sample": "SAMN46006400",
+          "tissue": "whole aphid",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 24656410,
+          "hisat2_mode": "default",
+          "aligned_percent": 94.9,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR31845207",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR31845207/SRR31845207"
+        },
+        {
+          "order": 6,
+          "run": "SRR32080021",
+          "study": "PRJNA1212189",
+          "sample": "SAMN46294298",
+          "tissue": "whole-body nymph",
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 46926680,
+          "hisat2_mode": "default",
+          "aligned_percent": 96.34,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR32080021",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR32080021/SRR32080021"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "57bb6382aab9f016b5fc95b26a211207dbb612001e40ed620d49fdd4c80664db",
+      "records": 184799,
+      "deduplicated_records": 146688,
+      "assemblies": [
+        {
+          "species": "Diuraphis noxia",
+          "assembly": "GCF_037042655.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-10-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037042655.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_037042655.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Metopolophium dirhodum",
+          "assembly": "GCF_019925205.1",
+          "shared_rank": "family",
+          "annotation_date": "2023-11-09",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019925205.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_019925205.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Myzus persicae",
+          "assembly": "GCF_001856785.1",
+          "shared_rank": "family",
+          "annotation_date": "2017-08-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001856785.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001856785.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Rhopalosiphum padi",
+          "assembly": "GCF_020882245.1",
+          "shared_rank": "family",
+          "annotation_date": "2023-11-09",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_020882245.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_020882245.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aphis gossypii",
+          "assembly": "GCF_020184175.1",
+          "shared_rank": "family",
+          "annotation_date": "2022-08-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_020184175.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_020184175.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Rhopalosiphum maidis",
+          "assembly": "GCF_003676215.2",
+          "shared_rank": "family",
+          "annotation_date": "2019-02-14",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003676215.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_003676215.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Melanaphis sacchari",
+          "assembly": "GCF_002803265.2",
+          "shared_rank": "family",
+          "annotation_date": "2018-06-27",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002803265.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002803265.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Sipha flava",
+          "assembly": "GCF_003268045.1",
+          "shared_rank": "family",
+          "annotation_date": "2018-07-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003268045.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_003268045.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

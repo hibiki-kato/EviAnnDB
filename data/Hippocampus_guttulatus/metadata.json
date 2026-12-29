@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Hippocampus guttulatus",
+    "taxid": 109282,
+    "group": "fish"
+  },
+  "annotation": {
+    "file": "Hippocampus_guttulatus.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 13240710,
+    "sha256": "e16384cfe5bd0ec5bf986aea8165af025a0a254224387c203b661a829f7e572f",
+    "checksum_record": "Hippocampus_guttulatus.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 21820,
+      "protein_coding_genes": 20783,
+      "processed_pseudo_gene_transcripts": 260,
+      "processed_pseudo_genes": 255,
+      "transcripts": 56299,
+      "long_non_coding_rnas": 792,
+      "distinct_proteins": 43947
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Wed Dec 16 21:22:46 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "1a1403a82da72a2122a903c8f308300d20d1e1706847d42b8d20ca622be1a96a",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_054856545.1",
+      "name": "",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054856545.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_054856545.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "2e7f7d61860ed80d02a4aff92ccce69ec3d25e890764f39fe0d45ba9c8c3c7ff"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR35077687",
+          "study": "PRJNA851781",
+          "sample": "SAMN50609223",
+          "tissue": "gill",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 47887691,
+          "hisat2_mode": "default",
+          "aligned_percent": 83.84,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35077687",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35077687/SRR35077687"
+        },
+        {
+          "order": 2,
+          "run": "SRR25130092",
+          "study": "PRJNA991130",
+          "sample": "SAMN36289446",
+          "tissue": "Kidney",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 25152047,
+          "hisat2_mode": "default",
+          "aligned_percent": 92.27,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR25130092",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR25130092/SRR25130092"
+        },
+        {
+          "order": 3,
+          "run": "SRR1324962",
+          "study": "PRJNA249058",
+          "sample": "SAMN02800139",
+          "tissue": "gills",
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 20361891,
+          "hisat2_mode": "default",
+          "aligned_percent": 93.98,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR1324962",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR1324962/SRR1324962"
+        },
+        {
+          "order": 4,
+          "run": "SRR35077689",
+          "study": "PRJNA851781",
+          "sample": "SAMN50609221",
+          "tissue": "brain",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 45340906,
+          "hisat2_mode": "default",
+          "aligned_percent": 86.79,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35077689",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35077689/SRR35077689"
+        },
+        {
+          "order": 5,
+          "run": "SRR35077686",
+          "study": "PRJNA851781",
+          "sample": "SAMN50609224",
+          "tissue": "liver",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 43677894,
+          "hisat2_mode": "default",
+          "aligned_percent": 89.79,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35077686",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35077686/SRR35077686"
+        },
+        {
+          "order": 6,
+          "run": "SRR35077688",
+          "study": "PRJNA851781",
+          "sample": "SAMN50609222",
+          "tissue": "eye",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 33541979,
+          "hisat2_mode": "default",
+          "aligned_percent": 82.73,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35077688",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35077688/SRR35077688"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "047239181a2045e97bc2bf2518bad857bf38844d24006a1e54416e07a9906a49",
+      "records": 488115,
+      "deduplicated_records": 411761,
+      "assemblies": [
+        {
+          "species": "Hippocampus bargibanti",
+          "assembly": "GCF_051943395.1",
+          "shared_rank": "genus",
+          "annotation_date": "2026-09-25",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051943395.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051943395.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Hippocampus comes",
+          "assembly": "GCF_001891065.2",
+          "shared_rank": "genus",
+          "annotation_date": "2025-06-30",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001891065.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001891065.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Hippocampus zosterae",
+          "assembly": "GCF_025434085.1",
+          "shared_rank": "genus",
+          "annotation_date": "2023-02-25",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_025434085.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_025434085.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Hippichthys cyanospilos",
+          "assembly": "GCF_059441005.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-09-11",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059441005.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059441005.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Idiotropiscis lumnitzeri",
+          "assembly": "GCF_059441095.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-09-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059441095.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059441095.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Urocampus carinirostris",
+          "assembly": "GCF_059441175.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-09-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059441175.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059441175.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Syngnathus floridae",
+          "assembly": "GCF_059516105.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-09-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_059516105.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_059516105.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Filicampus tigris",
+          "assembly": "GCF_054856515.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-07-24",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054856515.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_054856515.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Leptonotus elevatus",
+          "assembly": "GCF_054856555.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-07-24",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054856555.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_054856555.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Syngnathus leptorhynchus",
+          "assembly": "GCF_054491065.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-07-23",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054491065.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_054491065.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Doryrhamphus excisus",
+          "assembly": "GCF_037039965.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-01-26",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037039965.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_037039965.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Stigmatopora nigra",
+          "assembly": "GCF_051989575.1",
+          "shared_rank": "family",
+          "annotation_date": "2025-11-25",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051989575.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051989575.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

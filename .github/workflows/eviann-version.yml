@@ -1,0 +1,16 @@
+name: same EviAnn version
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import glob, json
+          want = json.load(open('versions.json'))['eviann']['commit']
+          bad = [f for f in glob.glob('data/*/metadata.json') if json.load(open(f))['run']['eviann_commit'] != want]
+          assert not bad, f'different EviAnn version: {bad}'
+          PY

@@ -1,0 +1,8 @@
+# For re-running: installs the latest EviAnn release on bioconda.
+#   conda env create -f environment.yml
+name: eviann-db
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - eviann

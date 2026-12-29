@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Medicago truncatula",
+    "taxid": 3880,
+    "group": "plant"
+  },
+  "annotation": {
+    "file": "Medicago_truncatula.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 8437308,
+    "sha256": "a14883eb418a8974ec81c3d3b2dfbe95dfff9a73863a495023b36f6054d84972",
+    "checksum_record": "Medicago_truncatula.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 30629,
+      "protein_coding_genes": 28612,
+      "processed_pseudo_gene_transcripts": 463,
+      "processed_pseudo_genes": 460,
+      "transcripts": 51209,
+      "long_non_coding_rnas": 1571,
+      "distinct_proteins": 42485
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Thu Dec 17 21:55:19 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "wrapper"
+    },
+    "log_sha256": "5dc910d905027f9f52cdbc2123fc14120ac022d52e8698a435498bbb484e41f3",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": [
+      "miniprot attempts: short: 16 threads, short failed with 16 threads, short: 8 threads",
+      "Ab initio stage onward rerun on 2026-12-27 after two SNAP jobs were killed. RNA and protein alignments reused."
+    ]
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_003473485.1",
+      "name": "MtrunA17r5.0-ANR",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003473485.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_003473485.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "69d77da7e4ab1717fe108ee48434191e5917167641010459538274b68c241ab5"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR41770377",
+          "study": "PRJNA1541583",
+          "sample": "SAMN64071891",
+          "tissue": "Leaf",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 40049816,
+          "hisat2_mode": "default",
+          "aligned_percent": 87.86,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41770377",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41770377/SRR41770377"
+        },
+        {
+          "order": 2,
+          "run": "ERR15817292",
+          "study": "PRJEB102165",
+          "sample": "SAMEA120473450",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 28772488,
+          "hisat2_mode": "default",
+          "aligned_percent": 86.45,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/ERR15817292",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR15817292/ERR15817292"
+        },
+        {
+          "order": 3,
+          "run": "SRR40191483",
+          "study": "PRJNA1513480",
+          "sample": "SAMN62452022",
+          "tissue": "leaf",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 23682996,
+          "hisat2_mode": "default",
+          "aligned_percent": 90.23,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR40191483",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40191483/SRR40191483"
+        },
+        {
+          "order": 4,
+          "run": "SRR34721754",
+          "study": "PRJNA1293154",
+          "sample": "SAMN50015176",
+          "tissue": null,
+          "instrument": "HiSeq X Ten",
+          "read_pairs": 25302009,
+          "hisat2_mode": "default",
+          "aligned_percent": 90.66,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR34721754",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR34721754/SRR34721754"
+        },
+        {
+          "order": 5,
+          "run": "SRR33367399",
+          "study": "PRJNA1256756",
+          "sample": "SAMN48196813",
+          "tissue": "Twenty-one days WSM419 inoculated nodule",
+          "instrument": "NextSeq 500",
+          "read_pairs": 30488922,
+          "hisat2_mode": "default",
+          "aligned_percent": 88.36,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33367399",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33367399/SRR33367399"
+        },
+        {
+          "order": 6,
+          "run": "SRR40567295",
+          "study": "PRJNA1525638",
+          "sample": "SAMN63014432",
+          "tissue": "leaf2",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 26094725,
+          "hisat2_mode": "default",
+          "aligned_percent": 82.54,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR40567295",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40567295/SRR40567295"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "50cc6a35578c7f11eb3fa8e7a8a99d830645ca2773857429eaa61e5b4af52128",
+      "records": 601334,
+      "deduplicated_records": 502404,
+      "assemblies": [
+        {
+          "species": "Medicago sativa",
+          "assembly": "GCF_051527215.1",
+          "shared_rank": "genus",
+          "annotation_date": "2026-07-09",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051527215.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051527215.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Trifolium pratense",
+          "assembly": "GCF_020283565.1",
+          "shared_rank": "family",
+          "annotation_date": "2022-01-12",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_020283565.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_020283565.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Lathyrus oleraceus",
+          "assembly": "GCF_024323335.1",
+          "shared_rank": "family",
+          "annotation_date": "2025-08-22",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_024323335.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_024323335.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Cicer arietinum",
+          "assembly": "GCF_000331145.2",
+          "shared_rank": "family",
+          "annotation_date": "2025-04-18",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000331145.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000331145.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Vicia villosa",
+          "assembly": "GCF_029867415.1",
+          "shared_rank": "family",
+          "annotation_date": "2023-08-08",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029867415.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_029867415.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Lotus japonicus",
+          "assembly": "GCF_012489685.1",
+          "shared_rank": "family",
+          "annotation_date": "2023-06-21",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_012489685.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_012489685.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phaseolus vulgaris",
+          "assembly": "GCF_051622355.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-11-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_051622355.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_051622355.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Vigna umbellata",
+          "assembly": "GCF_029865625.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-09-01",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029865625.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_029865625.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Cajanus cajan",
+          "assembly": "GCF_000230855.2",
+          "shared_rank": "family",
+          "annotation_date": "2026-07-13",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000230855.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000230855.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Vigna unguiculata",
+          "assembly": "GCF_037176805.1",
+          "shared_rank": "family",
+          "annotation_date": "2026-07-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037176805.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_037176805.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Glycine max",
+          "assembly": "GCF_000004515.6",
+          "shared_rank": "family",
+          "annotation_date": "2025-01-28",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000004515.6/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000004515.6/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Gastrolobium bilobum",
+          "assembly": "GCF_033153095.1",
+          "shared_rank": "family",
+          "annotation_date": "2023-12-11",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_033153095.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_033153095.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

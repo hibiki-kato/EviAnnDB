@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Ustilago maydis",
+    "taxid": 5270,
+    "group": "fungus"
+  },
+  "annotation": {
+    "file": "Ustilago_maydis.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 730952,
+    "sha256": "a723aecafef6e7108fa005b5f7dda4bfe739fb91d9f5693bbed23e17165f15f3",
+    "checksum_record": "Ustilago_maydis.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 6734,
+      "protein_coding_genes": 6690,
+      "processed_pseudo_gene_transcripts": 1,
+      "processed_pseudo_genes": 1,
+      "transcripts": 8584,
+      "long_non_coding_rnas": 43,
+      "distinct_proteins": 7425
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Tue Dec 15 20:49:47 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "environment"
+    },
+    "log_sha256": "07eee3a5d4f05ac224ed3333f5c1173ca589a6fca2a71f6491b32fad9592692c",
+    "warnings": [
+      "No readthrough IDs loaded. This can also mean no readthroughs were found."
+    ],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000328475.2",
+      "name": "Umaydis521_2.0",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000328475.2/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000328475.2/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "928cfffdedba8274a97e2a38b91967764ea1419153e6699a87caa1179cff945c"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR27732740",
+          "study": "PRJNA1061790",
+          "sample": "SAMN39281538",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 26481609,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR27732740",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27732740/SRR27732740"
+        },
+        {
+          "order": 2,
+          "run": "SRR25432340",
+          "study": "PRJNA998905",
+          "sample": "SAMN36718207",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 4000",
+          "read_pairs": 25388762,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR25432340",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR25432340/SRR25432340"
+        },
+        {
+          "order": 3,
+          "run": "SRR17692328",
+          "study": "PRJNA799334",
+          "sample": "SAMN25158085",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 4000",
+          "read_pairs": 28752217,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR17692328",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR17692328/SRR17692328"
+        },
+        {
+          "order": 4,
+          "run": "SRR8224519",
+          "study": "PRJNA506360",
+          "sample": "SAMN10458452",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 37123402,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR8224519",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR8224519/SRR8224519"
+        },
+        {
+          "order": 5,
+          "run": "SRR21838960",
+          "study": "PRJNA887777",
+          "sample": "SAMN31185246",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 10304706,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR21838960",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR21838960/SRR21838960"
+        },
+        {
+          "order": 6,
+          "run": "SRR19630046",
+          "study": "PRJNA848199",
+          "sample": "SAMN28986757",
+          "tissue": "cultures",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 31968665,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR19630046",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR19630046/SRR19630046"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "2620a8dde54634e387b8ec815486a260841f3906340e5845c9a832e4531a5204",
+      "records": 48354,
+      "deduplicated_records": 48204,
+      "assemblies": [
+        {
+          "species": "Mycosarcoma maydis",
+          "assembly": "GCF_000328475.2",
+          "shared_rank": "genus",
+          "annotation_date": "2024-12-03",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000328475.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000328475.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Kalmanozyma brasiliensis",
+          "assembly": "GCF_000497045.1",
+          "shared_rank": "order",
+          "annotation_date": "2023-09-13",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000497045.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000497045.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Moesziomyces antarcticus",
+          "assembly": "GCF_000747765.1",
+          "shared_rank": "order",
+          "annotation_date": "2023-12-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000747765.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000747765.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Pseudozyma flocculosa",
+          "assembly": "GCF_000417875.1",
+          "shared_rank": "order",
+          "annotation_date": "2021-12-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000417875.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000417875.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Ustilago hordei",
+          "assembly": "GCF_900519145.1",
+          "shared_rank": "order",
+          "annotation_date": "2021-09-15",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_900519145.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_900519145.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Sporisorium graminicola",
+          "assembly": "GCF_005498985.1",
+          "shared_rank": "order",
+          "annotation_date": "2019-07-17",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_005498985.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_005498985.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Pseudozyma hubeiensis",
+          "assembly": "GCF_000403515.1",
+          "shared_rank": "order",
+          "annotation_date": "2015-04-20",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000403515.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000403515.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

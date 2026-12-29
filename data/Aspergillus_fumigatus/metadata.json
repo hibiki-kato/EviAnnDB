@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Aspergillus fumigatus",
+    "taxid": 746128,
+    "group": "fungus"
+  },
+  "annotation": {
+    "file": "Aspergillus_fumigatus.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 2257224,
+    "sha256": "f710e640e6ff01bc3b1d623d980638e650e4517f3d56bb7b5d85ff9b450405e7",
+    "checksum_record": "Aspergillus_fumigatus.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 10316,
+      "protein_coding_genes": 9810,
+      "processed_pseudo_gene_transcripts": 7,
+      "processed_pseudo_genes": 7,
+      "transcripts": 19423,
+      "long_non_coding_rnas": 508,
+      "distinct_proteins": 13663
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Tue Dec 15 21:40:46 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "environment"
+    },
+    "log_sha256": "8c5142a7fb2bb2a6a341cd9022bd460a83b9f44c4f805c9435d0cbcaa8d0e3ea",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000002655.1",
+      "name": "ASM265v1",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002655.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000002655.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "4d850d80f31f701157a81852ee8e821672dcd4260722a9194df28c88f3f60be3"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR40132616",
+          "study": "PRJNA1511641",
+          "sample": "SAMN62364896",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 23691201,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR40132616",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40132616/SRR40132616"
+        },
+        {
+          "order": 2,
+          "run": "SRR35628615",
+          "study": "PRJNA1334547",
+          "sample": "SAMN51882565",
+          "tissue": "mycelium",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 22726868,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35628615",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35628615/SRR35628615"
+        },
+        {
+          "order": 3,
+          "run": "SRR35514948",
+          "study": "PRJNA1331772",
+          "sample": "SAMN51648517",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 26807112,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR35514948",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35514948/SRR35514948"
+        },
+        {
+          "order": 4,
+          "run": "SRR40427462",
+          "study": "PRJNA1521373",
+          "sample": "SAMN62799677",
+          "tissue": "Petri Dish",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 59165729,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR40427462",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40427462/SRR40427462"
+        },
+        {
+          "order": 5,
+          "run": "SRR39294432",
+          "study": "PRJNA1481417",
+          "sample": "SAMN48998849",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 21305610,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR39294432",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39294432/SRR39294432"
+        },
+        {
+          "order": 6,
+          "run": "ERR17687403",
+          "study": "PRJEB123422",
+          "sample": "SAMEA123289350",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 16691576,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/ERR17687403",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR17687403/ERR17687403"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "96e7851a898b94c1376addbfedca3632e37eddecc58a30d883c7f4eea23b865e",
+      "records": 129569,
+      "deduplicated_records": 128536,
+      "assemblies": [
+        {
+          "species": "Aspergillus lentulus",
+          "assembly": "GCF_001445615.1",
+          "shared_rank": "genus",
+          "annotation_date": "2026-10-19",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001445615.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001445615.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus udagawae",
+          "assembly": "GCF_001078395.1",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001078395.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001078395.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus thermomutatus",
+          "assembly": "GCF_002237265.1",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002237265.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002237265.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus novofumigatus",
+          "assembly": "GCF_002847465.1",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002847465.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002847465.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus pseudoviridinutans",
+          "assembly": "GCF_018340605.1",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018340605.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_018340605.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus viridinutans",
+          "assembly": "GCF_018404265.1",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018404265.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_018404265.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus clavatus",
+          "assembly": "GCF_000002715.2",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-15",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002715.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000002715.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus fischeri",
+          "assembly": "GCF_000149645.3",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-15",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000149645.3/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000149645.3/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus ruber",
+          "assembly": "GCF_000600275.1",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000600275.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000600275.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus nomiae",
+          "assembly": "GCF_001204775.2",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001204775.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001204775.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus bombycis",
+          "assembly": "GCF_001792695.1",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001792695.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001792695.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Aspergillus brasiliensis",
+          "assembly": "GCF_001889945.1",
+          "shared_rank": "genus",
+          "annotation_date": "2025-09-16",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001889945.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_001889945.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

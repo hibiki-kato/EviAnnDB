@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Limulus polyphemus",
+    "taxid": 6850,
+    "group": "chelicerate"
+  },
+  "annotation": {
+    "file": "Limulus_polyphemus.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 7999495,
+    "sha256": "220d9669a502a7b094b54b0b26c5c3069632166216d395d56df598d9106efb79",
+    "checksum_record": "evidence/genome.fna.pseudo_label.gff.gz",
+    "run_log_counts": {
+      "genes": 24112,
+      "protein_coding_genes": 16113,
+      "processed_pseudo_gene_transcripts": 6,
+      "processed_pseudo_genes": 5,
+      "transcripts": 38422,
+      "long_non_coding_rnas": 8237,
+      "distinct_proteins": 27693
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Tue Dec 15 07:21:07 EST 2026",
+    "threads": 16,
+    "threads_source": "last_eviann_start_log",
+    "first_hisat2_threads": null,
+    "dependency_check": {
+      "miniprot": "environment",
+      "hisat2": "environment"
+    },
+    "log_sha256": "3af23b707748072bf04033ec40fbdf5fb00f5a9edad1813a9c1cf230d46b48c3",
+    "warnings": [
+      "Seven lncRNA genes have coordinates beyond the end of their contig, probably due to a UTR-averaging bug in EviAnn's filter_by_score.pl."
+    ],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000517525.1",
+      "name": "Limulus_polyphemus-2.1.2",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000517525.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000517525.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "740c5cbb9284067ffe491712fa8d39de20d543529226f1ca448d7a00d3a5073b"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "DRR345791",
+          "study": "PRJDB12911",
+          "sample": "SAMD00441457",
+          "tissue": null,
+          "instrument": "Illumina MiSeq",
+          "read_pairs": 12826812,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/DRR345791",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR345791/DRR345791"
+        },
+        {
+          "order": 2,
+          "run": "SRR5602497",
+          "study": "PRJNA386859",
+          "sample": "SAMN07136286",
+          "tissue": "Female germline",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 33022076,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR5602497",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5602497/SRR5602497"
+        },
+        {
+          "order": 3,
+          "run": "SRR4215559",
+          "study": "PRJNA340463",
+          "sample": "SAMN05713724",
+          "tissue": "protocerebrum, subesophageal ganglion and ventral nerve cord",
+          "instrument": "Illumina HiSeq 1000",
+          "read_pairs": 29093573,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR4215559",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR4215559/SRR4215559"
+        },
+        {
+          "order": 4,
+          "run": "SRR3984982",
+          "study": "PRJNA298368",
+          "sample": "SAMN04158628",
+          "tissue": "whole body",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 43876782,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR3984982",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR3984982/SRR3984982"
+        },
+        {
+          "order": 5,
+          "run": "SRR5602500",
+          "study": "PRJNA386859",
+          "sample": "SAMN07136287",
+          "tissue": "Female muscle, heart and liver",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 32085634,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR5602500",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5602500/SRR5602500"
+        },
+        {
+          "order": 6,
+          "run": "SRR5602501",
+          "study": "PRJNA386859",
+          "sample": "SAMN07136288",
+          "tissue": "Male germline",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 26811844,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR5602501",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR5602501/SRR5602501"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "c3361cea9b158695123f675b78ea90d38dfb0be65b109ca30cfe6fda7e20f557",
+      "records": 415482,
+      "deduplicated_records": 317740,
+      "assemblies": [
+        {
+          "species": "Tachypleus tridentatus",
+          "assembly": "GCF_004210375.1",
+          "shared_rank": "family",
+          "annotation_date": "2025-08-27",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004210375.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_004210375.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Mastigoproctus giganteus",
+          "assembly": "GCF_048544385.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-11-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_048544385.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_048544385.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Typopeltis vanoorti",
+          "assembly": "GCF_054136105.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-11-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054136105.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_054136105.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Leiobunum rupestre",
+          "assembly": "GCF_980474605.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-30",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_980474605.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_980474605.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phalangium opilio",
+          "assembly": "GCF_054372755.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054372755.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_054372755.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Amblyomma mixtum",
+          "assembly": "GCF_055824585.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-14",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_055824585.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_055824585.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Tetranychus urticae",
+          "assembly": "GCF_039701765.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-08",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_039701765.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_039701765.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Pholcus phalangioides",
+          "assembly": "GCF_987345545.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-10-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_987345545.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_987345545.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Parasteatoda tepidariorum",
+          "assembly": "GCF_982258835.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-08-06",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_982258835.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_982258835.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Varroa destructor",
+          "assembly": "GCF_002443255.2",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-08-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002443255.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002443255.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Varroa jacobsoni",
+          "assembly": "GCF_002532875.2",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-08-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002532875.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002532875.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Stegodyphus dumicola",
+          "assembly": "GCF_044657685.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2026-07-09",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_044657685.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_044657685.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

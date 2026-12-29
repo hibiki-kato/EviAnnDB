@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Strongylocentrotus purpuratus",
+    "taxid": 7668,
+    "group": "echinoderm"
+  },
+  "annotation": {
+    "file": "Strongylocentrotus_purpuratus.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 7567074,
+    "sha256": "c28d8a5da43903ac5a0e142e708dcc78805f8cc047d3442014d4d8216dc3cdbd",
+    "checksum_record": "evidence/genome.fna.pseudo_label.gff.gz",
+    "run_log_counts": {
+      "genes": 21637,
+      "protein_coding_genes": 19090,
+      "processed_pseudo_gene_transcripts": 175,
+      "processed_pseudo_genes": 170,
+      "transcripts": 33027,
+      "long_non_coding_rnas": 2390,
+      "distinct_proteins": 27905
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Tue Dec 15 04:29:11 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "environment",
+      "hisat2": "environment"
+    },
+    "log_sha256": "d67596ca425fe4afc90c1adf973d412b1e6ac25e2efccc24e8ef9e048f5a4320",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000002235.5",
+      "name": "Spur_5.0",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002235.5/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000002235.5/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "b0a9c1da094fdc7729cafeacf9c8edb9d69cfe9901970c1341c6cae1a31ded47"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR38859344",
+          "study": "PRJNA1471157",
+          "sample": "SAMN60441462",
+          "tissue": "coelomocytes",
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 56258220,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR38859344",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38859344/SRR38859344"
+        },
+        {
+          "order": 2,
+          "run": "SRR32740706",
+          "study": "PRJNA1237378",
+          "sample": "SAMN47419039",
+          "tissue": "Whole organism",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 34876550,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR32740706",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR32740706/SRR32740706"
+        },
+        {
+          "order": 3,
+          "run": "SRR34723214",
+          "study": "PRJNA1297186",
+          "sample": "SAMN50212027",
+          "tissue": "Whole larvae (7dpf)",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 40536943,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR34723214",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR34723214/SRR34723214"
+        },
+        {
+          "order": 4,
+          "run": "SRR33981747",
+          "study": "PRJNA1276984",
+          "sample": "SAMN49091910",
+          "tissue": "first segment of intestine",
+          "instrument": "NextSeq 2000",
+          "read_pairs": 47865155,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33981747",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33981747/SRR33981747"
+        },
+        {
+          "order": 5,
+          "run": "SRR31801532",
+          "study": "PRJNA1201595",
+          "sample": "SAMN45938541",
+          "tissue": "primary spine",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 26852125,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR31801532",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR31801532/SRR31801532"
+        },
+        {
+          "order": 6,
+          "run": "SRR21894957",
+          "study": "PRJNA890282",
+          "sample": "SAMN31274474",
+          "tissue": "embryos",
+          "instrument": "NextSeq 500",
+          "read_pairs": 24007921,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR21894957",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR21894957/SRR21894957"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "e039ff2426d26e4c7aff510023674279be4880b973e8a6a204b1d0dbf232ba21",
+      "records": 119458,
+      "deduplicated_records": 104422,
+      "assemblies": [
+        {
+          "species": "Lytechinus pictus",
+          "assembly": "GCF_037042905.1",
+          "shared_rank": "class",
+          "annotation_date": "2024-03-28",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_037042905.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_037042905.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Lytechinus variegatus",
+          "assembly": "GCF_018143015.1",
+          "shared_rank": "class",
+          "annotation_date": "2021-05-12",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018143015.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_018143015.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Diadema setosum",
+          "assembly": "GCF_964275005.2",
+          "shared_rank": "class",
+          "annotation_date": "2026-04-01",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_964275005.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_964275005.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Diadema antillarum",
+          "assembly": "GCF_040938485.1",
+          "shared_rank": "class",
+          "annotation_date": "2025-02-27",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040938485.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_040938485.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Phytophthora infestans",
+    "taxid": 4787,
+    "group": "oomycete"
+  },
+  "annotation": {
+    "file": "Phytophthora_infestans.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 2322639,
+    "sha256": "c69d467b4da2e37c3e29bb60e5ae8603e81ba88fa2c12db43849c295329ddf66",
+    "checksum_record": "Phytophthora_infestans.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 16384,
+      "protein_coding_genes": 15586,
+      "processed_pseudo_gene_transcripts": 324,
+      "processed_pseudo_genes": 306,
+      "transcripts": 22041,
+      "long_non_coding_rnas": 506,
+      "distinct_proteins": 19120
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Wed Dec 16 09:42:31 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "environment"
+    },
+    "log_sha256": "12098bd770480290997ef1920c35160aa59c8e5947d0e26fc23ece22e4d4bf78",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000142945.1",
+      "name": "ASM14294v1",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000142945.1/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000142945.1/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "63edb16ebc0b027beaa2a2a9741aff910b60594ccc2f2648cda9fdb393289794"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR38395643",
+          "study": "PRJNA1462348",
+          "sample": "SAMN58790799",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 12432731,
+          "hisat2_mode": "default",
+          "aligned_percent": 87.45,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR38395643",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38395643/SRR38395643"
+        },
+        {
+          "order": 2,
+          "run": "SRR38273056",
+          "study": "PRJNA1457213",
+          "sample": "SAMN57448813",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 25794164,
+          "hisat2_mode": "default",
+          "aligned_percent": 90.72,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR38273056",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38273056/SRR38273056"
+        },
+        {
+          "order": 3,
+          "run": "SRR18460538",
+          "study": "PRJNA819263",
+          "sample": "SAMN26903209",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 4000",
+          "read_pairs": 35808958,
+          "hisat2_mode": "default",
+          "aligned_percent": 0.47,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR18460538",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR18460538/SRR18460538"
+        },
+        {
+          "order": 4,
+          "run": "ERR1554660",
+          "study": "PRJEB14966",
+          "sample": "SAMEA4364762",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 38806803,
+          "hisat2_mode": "default",
+          "aligned_percent": 0.95,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/ERR1554660",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1554660/ERR1554660"
+        },
+        {
+          "order": 5,
+          "run": "SRR14871478",
+          "study": "PRJNA739688",
+          "sample": "SAMN19797457",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 2000",
+          "read_pairs": 59419643,
+          "hisat2_mode": "default",
+          "aligned_percent": 2.14,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR14871478",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR14871478/SRR14871478"
+        },
+        {
+          "order": 6,
+          "run": "SRR11498167",
+          "study": "PRJNA622764",
+          "sample": "SAMN14526353",
+          "tissue": "cell culture",
+          "instrument": "Illumina HiSeq 2500",
+          "read_pairs": 23925916,
+          "hisat2_mode": "default",
+          "aligned_percent": 73.37,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR11498167",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR11498167/SRR11498167"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "5575ed21953ffeefe5fb04bd95bc59f1ad23da9ced45cfa72ea4a8b9923ce004",
+      "records": 116488,
+      "deduplicated_records": 112591,
+      "assemblies": [
+        {
+          "species": "Phytophthora cinnamomi",
+          "assembly": "GCF_018691715.1",
+          "shared_rank": "genus",
+          "annotation_date": "2024-08-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_018691715.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_018691715.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phytophthora ramorum",
+          "assembly": "GCF_020800215.1",
+          "shared_rank": "genus",
+          "annotation_date": "2024-08-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_020800215.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_020800215.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phytophthora sojae",
+          "assembly": "GCF_000149755.1",
+          "shared_rank": "genus",
+          "annotation_date": "2014-10-09",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000149755.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000149755.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Phytophthora nicotianae",
+          "assembly": "GCF_000247585.1",
+          "shared_rank": "genus",
+          "annotation_date": "2014-08-27",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000247585.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000247585.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Bremia lactucae",
+          "assembly": "GCF_004359215.1",
+          "shared_rank": "family",
+          "annotation_date": "2024-08-29",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_004359215.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_004359215.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Plasmopara halstedii",
+          "assembly": "GCF_900000015.1",
+          "shared_rank": "family",
+          "annotation_date": "2020-10-01",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_900000015.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_900000015.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "eviann": {
+    "repository": "https://github.com/alekseyzimin/eviann",
+    "commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "latest_release_reviewed": "v2.0.8",
+    "archive_sha256": "9e187a7d32b85e716cd1552cb8efaf4a367594384bcad0993726399d224b9a67",
+    "local_changes": [
+      "hisat_stringtie.sh invoked with bash -o pipefail",
+      "When enabled, the miniprot wrapper separates proteins longer than 10000 aa and retries failed alignments at lower thread counts",
+      "HISAT2 wrapper can restart slow runs with --no-temp-splicesite"
+    ]
+  },
+  "versions": {
+    "blast": "2.17.0",
+    "gffcompare": "0.12.10",
+    "gffread": "0.12.9",
+    "hisat2": "2.2.3",
+    "minimap2": "2.31",
+    "miniprot": "0.18",
+    "perl": "5.32.1",
+    "pigz": "2.8",
+    "samtools": "1.24",
+    "snap": "2017_03_01",
+    "sra-tools": "3.4.1",
+    "stringtie": "3.0.3",
+    "transdecoder": "5.7.1"
+  },
+  "environment": {
+    "PERL_HASH_SEED": "0",
+    "PERL_PERTURB_KEYS": "0",
+    "LC_ALL": "C"
+  },
+  "ufasta": {
+    "version": null,
+    "binary_sha256": "45ea93d8ab9e6d94573d6295baaef85830e950ca76815a58236c2e3aa860ec94"
+  },
+  "scope": "Panel baseline. Local wrappers and patches used in individual runs are described in each metadata.json."
+}

@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "organism": {
+    "name": "Chlamydomonas reinhardtii",
+    "taxid": 3055,
+    "group": "alga"
+  },
+  "annotation": {
+    "file": "Chlamydomonas_reinhardtii.eviann.gff.gz",
+    "format": "GFF3",
+    "compression": "gzip",
+    "bytes": 2768049,
+    "sha256": "c59fa5aafd2c2fc13040f28c92488366209470459f90696cca02626e9b75ec14",
+    "checksum_record": "Chlamydomonas_reinhardtii.eviann.gff.gz",
+    "run_log_counts": {
+      "genes": 9025,
+      "protein_coding_genes": 8037,
+      "processed_pseudo_gene_transcripts": 41,
+      "processed_pseudo_genes": 35,
+      "transcripts": 11806,
+      "long_non_coding_rnas": 958,
+      "distinct_proteins": 10143
+    }
+  },
+  "run": {
+    "eviann_commit": "44df8e51395b1a2763e4fa9392c4ac0c1b092c62",
+    "software": "../../versions.json",
+    "started": "Wed Dec 16 02:37:34 EST 2026",
+    "threads": 16,
+    "threads_source": "inferred_from_first_hisat2_header",
+    "first_hisat2_threads": 16,
+    "dependency_check": {
+      "miniprot": "wrapper",
+      "hisat2": "environment"
+    },
+    "log_sha256": "c51991c2cb45bd403e16acd68adee66f6cee49efdf3501bebaba80c81f83672e",
+    "warnings": [],
+    "working_directory": "$W/eviann",
+    "command": "eviann.sh -t 16 -g \"$W/genome/genome.fna\" -r \"$W/rna/rna.txt\" -p \"$W/proteins/proteins_related.faa\" --debug",
+    "changes": []
+  },
+  "inputs": {
+    "genome": {
+      "assembly": "GCF_000002595.2",
+      "name": "Chlamydomonas_reinhardtii_v5.5",
+      "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002595.2/",
+      "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000002595.2/download?include_annotation_type=GENOME_FASTA",
+      "file": "genome.fna.gz",
+      "sha256": "655a05f3feb2c063f0983dbfbc3c01c0695af598805fc08f7b18cec8723a1b4b"
+    },
+    "rna": {
+      "source": "NCBI SRA",
+      "catalog": "ENA",
+      "extraction": "fasterq-dump --split-files",
+      "runs": [
+        {
+          "order": 1,
+          "run": "SRR41597154",
+          "study": "PRJNA1176176",
+          "sample": "SAMN64722455",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 4000",
+          "read_pairs": 17576649,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41597154",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41597154/SRR41597154"
+        },
+        {
+          "order": 2,
+          "run": "SRR41230659",
+          "study": "PRJNA1545247",
+          "sample": "SAMN64256344",
+          "tissue": null,
+          "instrument": "Illumina NovaSeq X",
+          "read_pairs": 22756869,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR41230659",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR41230659/SRR41230659"
+        },
+        {
+          "order": 3,
+          "run": "SRR39071289",
+          "study": "PRJNA1476644",
+          "sample": "SAMN60721515",
+          "tissue": null,
+          "instrument": "Illumina HiSeq 4000",
+          "read_pairs": 38283833,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR39071289",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39071289/SRR39071289"
+        },
+        {
+          "order": 4,
+          "run": "SRR39887787",
+          "study": "PRJNA1503694",
+          "sample": "SAMN62028275",
+          "tissue": "whole cultured cells",
+          "instrument": "Illumina NovaSeq X Plus",
+          "read_pairs": 24819003,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR39887787",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39887787/SRR39887787"
+        },
+        {
+          "order": 5,
+          "run": "SRR33906009",
+          "study": "PRJNA1274047",
+          "sample": "SAMN48974076",
+          "tissue": "single cells",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 47477218,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR33906009",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33906009/SRR33906009"
+        },
+        {
+          "order": 6,
+          "run": "SRR32523153",
+          "study": "PRJNA1229176",
+          "sample": "SAMN47124103",
+          "tissue": "Chlamydomonas reinhardtii13",
+          "instrument": "Illumina NovaSeq 6000",
+          "read_pairs": 23081897,
+          "hisat2_mode": "default (panel record)",
+          "aligned_percent": null,
+          "source": "https://www.ebi.ac.uk/ena/browser/view/SRR32523153",
+          "download": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR32523153/SRR32523153"
+        }
+      ],
+      "selected_but_not_used": []
+    },
+    "proteins": {
+      "source": "NCBI RefSeq",
+      "file": "proteins_related.faa.gz",
+      "sha256": "6c8066a51a6ed53ddfa7103f939382359d2835029eedcbd48917ecb14d66e7b3",
+      "records": 101364,
+      "deduplicated_records": 100782,
+      "assemblies": [
+        {
+          "species": "Volvox carteri",
+          "assembly": "GCF_000143455.1",
+          "shared_rank": "order",
+          "annotation_date": "2024-01-09",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000143455.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000143455.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Monoraphidium neglectum",
+          "assembly": "GCF_000611645.1",
+          "shared_rank": "class",
+          "annotation_date": "2015-09-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000611645.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000611645.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Coccomyxa subellipsoidea",
+          "assembly": "GCF_000258705.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2015-06-10",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000258705.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000258705.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Auxenochlorella protothecoides",
+          "assembly": "GCF_000733215.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2015-02-24",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000733215.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000733215.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Chlorella variabilis",
+          "assembly": "GCF_000147415.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2014-09-25",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000147415.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000147415.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Micromonas pusilla",
+          "assembly": "GCF_000151265.4",
+          "shared_rank": "phylum",
+          "annotation_date": "2024-01-05",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000151265.4/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000151265.4/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Micromonas commoda",
+          "assembly": "GCF_000090985.2",
+          "shared_rank": "phylum",
+          "annotation_date": "2023-04-03",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000090985.2/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000090985.2/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Ostreococcus tauri",
+          "assembly": "GCF_000214015.3",
+          "shared_rank": "phylum",
+          "annotation_date": "2023-04-03",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000214015.3/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000214015.3/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Bathycoccus prasinos",
+          "assembly": "GCF_002220235.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2023-04-03",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002220235.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_002220235.1/download?include_annotation_type=PROT_FASTA"
+        },
+        {
+          "species": "Ostreococcus lucimarinus",
+          "assembly": "GCF_000092065.1",
+          "shared_rank": "phylum",
+          "annotation_date": "2017-07-19",
+          "source": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000092065.1/",
+          "download": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000092065.1/download?include_annotation_type=PROT_FASTA"
+        }
+      ],
+      "selected_but_not_used": []
+    }
+  }
+}
